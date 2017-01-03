@@ -1,0 +1,24 @@
+{{ $baseurl := .Site.BaseURL }}
+
+{{ partial "header.html" . }}
+{{ partial "navbar.html" . }}
+
+<header>
+    <h1>Recent Posts:</h1>
+</header>
+
+<ul class="summaries">
+{{ range (where .Site.Pages ".Params.pinned" "!=" nil) }}
+<li class="pinned">
+{{ .Render "summary" }}
+</li>
+{{ end }}
+
+{{ range first 5 (where .Site.Pages ".Params.pinned" "=" nil) }}
+<li>
+{{ .Render "summary" }}
+</li>
+{{ end }}
+</ul>
+
+{{ partial "footer.html" . }}

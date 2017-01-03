@@ -1,0 +1,56 @@
+{{ partial "header.html" . }}
+{{ partial "navbar.html" . }}
+
+<article>
+<header>
+    <h1>{{ .Title }}</h1>
+    <ul>
+    {{ $collabs := .Site.Author.collaborators }}
+    {{ range $author := .Params.authors }}
+        {{ $collab := (index $collabs $author) }}
+        {{ if $collab }}
+        <li>
+        {{ if $collab.website }}
+            <a href="{{ $collab.website }}">
+                {{ $collab.name }}
+            </a>
+        {{ else }}
+            {{ $collab.name }}
+        {{ end }}
+        </li>
+        {{ end }}
+    {{ end }}
+    </ul>
+    <p>
+        In {{ .Params.venue }}.
+        <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+            {{ .Date.Format "2006" }}
+        </time>.
+    </p>
+
+    {{ if isset .Params "downloads" }}
+    <ul>
+        {{ range $key, $url := .Params.downloads }}
+        <li><a href="{{ $url }}">[{{ $key }}]</a></li>
+        {{ end }}
+    </ul>
+    {{ end }}
+
+</header>
+
+{{ .Content }}
+
+<footer>
+
+<!-- Notes -->
+{{ if isset .Params "notes" }}
+<p>
+    {{ .Params.notes }}
+</p>
+{{ end }}
+
+</footer>
+
+</article>
+
+{{ partial "footer.html" . }}

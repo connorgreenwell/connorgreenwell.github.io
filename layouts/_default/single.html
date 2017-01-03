@@ -1,0 +1,13 @@
+{{ partial "header.html" . }}
+{{ partial "navbar.html" . }}
+
+<article>
+<header>
+    <h1>{{ .Title }}</h1>
+</header>
+
+{{ .Content }}
+
+</article>
+
+{{ partial "footer.html" . }}

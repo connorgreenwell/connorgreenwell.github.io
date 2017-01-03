@@ -1,0 +1,35 @@
+baseurl: "http://connorgreenwell.com/"
+languageCode: "en-us"
+title: "Connor Greenwell"
+
+author:
+    name: "Connor Greenwell"
+    github: "connorgreenwell"
+    twitter: "csgreenwell"
+    cv: "/pdfs/cv.pdf"
+
+    collaborators:
+        connor_greenwell:
+            name: "Greenwell, C."
+        nathan_jacobs:
+            name: "Jacobs, N."
+            website: "http://cs.uky.edu/~jacobs"
+        richard_souvenir:
+            name: "Souvenir, R."
+            website: "https://cis.temple.edu/~souvenir/"
+        scott_workman:
+            name: "Workman, S."
+            website: "http://cs.uky.edu/~scott"
+        ted_zhai:
+            name: "Zhai, M."
+            website: "http://cs.uky.edu/~ted/"
+        tariq_islam:
+            name: "Islam, M. T."
+            website: "http://cs.uky.edu/~tarik/"
+        ryan_baltenberger:
+            name: "Baltenberger, R."
+            website: "http://baltenberger.com/"
+        scott_spurlock:
+            name: "Spurlock, S."
+            website: "http://facstaff.elon.edu/sspurlock/"
+
