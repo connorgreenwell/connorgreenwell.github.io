@@ -1,11 +1,19 @@
 ---
-date: 1992-11-10
 title: "About Me"
 ---
 
-I am a PhD student and Research Assistant at the [University of
-Kentucky](http://uky.edu/), where my advisor is [Dr. Nathan
-Jacobs](http://cs.uky.edu/~jacobs/). 
+I am a first year PhD student and Research Assistant in the Department of
+[Computer Science][csdept] at the [University of Kentucky][uky]. My advisor is
+[Dr. Nathan Jacobs][jacobs]. My research invloves applying deep learning to the
+field of computer vision; specifically the tasks of camera geocalibration and
+mapping relationships in large sets of facial imagery. 
+
+Previously, I worked as an undergraduate researcher at [UKs][uky] [Vis
+Center][vis] from January 2014 to May 2016. In the summer of 2014, I worked at
+[UNCCs][uncc] [ViaLab][vialab], under the direction of [Dr. Richard
+Souvenir][souvenir].
+
+You can keep up with my work on [Semantic Scholar](https://www.semanticscholar.org/author/Connor-Greenwell/2121759).
 
 # Research Interests
 
@@ -13,11 +21,13 @@ Jacobs](http://cs.uky.edu/~jacobs/).
 - Generative Models
 - Deep Learning
 
-# History
 
-Previously, I worked as an undergraduate researcher at [UKs](http://uky.edu)
-[Vis Center](http://vis.uky.edu/) from January 2014 to May 2016.
+[uky]: http://uky.edu/ "University of Kentucky"
+[csdept]: http://cs.uky.edu/ "Department of Computer Science"
+[uncc]: http://www.uncc.edu/ "UNC - Charlotte"
 
-In the summer of 2014, I worked at [UNCCs](http://www.uncc.edu/)
-[ViaLab](http://vialab.uncc.edu/), with [Dr. Richard
-Souvenir](http://odin.uncc.edu/~souvenir/).
+[vis]: http://vis.uky.edu/ "The VisCenter"
+[vialab]: http://vialab.uncc.edu/ "The ViaLab"
+
+[jacobs]: http://cs.uky.edu/~jacobs/ "Dr. Nathan Jacobs"
+[souvenir]: https://cis.temple.edu/~souvenir/ "Dr. Richard Souvenir"
