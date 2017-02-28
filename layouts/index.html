@@ -7,18 +7,15 @@
     <h1>Recent Posts:</h1>
 </header>
 
-<ul class="summaries">
-{{ range (where .Site.Pages ".Params.pinned" "!=" nil) }}
-<li class="pinned">
-{{ .Render "summary" }}
-</li>
+{{ $pager := (.Paginator 5) }}
+{{ range $index, $page := $pager.Pages }}
+
+{{ $page.Render "summary" }}
+
+{{ if ne (add $index 1) $pager.PageSize }}
+<hr>
 {{ end }}
 
-{{ range first 5 (where .Site.Pages ".Params.pinned" "=" nil) }}
-<li>
-{{ .Render "summary" }}
-</li>
 {{ end }}
-</ul>
 
 {{ partial "footer.html" . }}

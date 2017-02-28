@@ -28,19 +28,19 @@
         </time>.
     </p>
 
-    {{ if isset .Params "downloads" }}
-    <ul>
-        {{ range $key, $url := .Params.downloads }}
-        <li><a href="{{ $url }}">[{{ $key }}]</a></li>
-        {{ end }}
-    </ul>
-    {{ end }}
-
 </header>
 
 {{ .Content }}
 
 <footer>
+
+{{ if isset .Params "downloads" }}
+<ul>
+    {{ range $key, $url := .Params.downloads }}
+    <li><a href="{{ $url }}">[{{ $key }}]</a></li>
+    {{ end }}
+</ul>
+{{ end }}
 
 <!-- Notes -->
 {{ if isset .Params "notes" }}

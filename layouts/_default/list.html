@@ -6,14 +6,10 @@
 </header>
 
 <section>
-<ul class="summaries">
 {{ $baseurl := .Site.BaseURL }}
 {{ range .Data.Pages }}
-<li>
 {{ .Render "summary" }}
-</li>
 {{ end }}
-</ul>
 </section>
 
 {{ partial "footer.html" . }}
