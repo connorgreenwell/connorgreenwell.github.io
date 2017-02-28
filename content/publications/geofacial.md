@@ -15,6 +15,7 @@ thumbnail: "geofaces/overview.jpg"
 
 downloads:
     pdf: "pdfs/islam2015geofacial.pdf"
+    website: http://geofaces.csr.uky.edu/
 ---
 
 <figure>

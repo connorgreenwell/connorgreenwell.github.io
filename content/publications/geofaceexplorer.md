@@ -15,6 +15,7 @@ thumbnail: "geofaces/world-beard-grid.png"
 
 downloads:
     pdf: "pdfs/greenwell2014geofaceexplorer.pdf"
+    website: http://geofaces.csr.uky.edu/
 ---
 
 <figure>

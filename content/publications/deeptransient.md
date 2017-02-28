@@ -13,7 +13,7 @@ authors:
 venue: "IEEE Winter Conference on Applications of Computer Vision (WACV)"
 venue_short: "WACV"
 
-thumbnail: "deeptransient/cartoon.png"
+thumbnail: "deeptransient/splice.png"
 ---
 
 <figure>
