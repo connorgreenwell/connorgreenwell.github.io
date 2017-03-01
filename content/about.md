@@ -2,6 +2,8 @@
 title: "About Me"
 ---
 
+{{< figure src="/img/me.jpg" >}}
+
 I am a first year PhD student and Research Assistant in the Department of
 [Computer Science][csdept] at the [University of Kentucky][uky]. My advisor is
 [Dr. Nathan Jacobs][jacobs]. My research invloves applying deep learning to the
@@ -11,9 +13,7 @@ mapping relationships in large sets of facial imagery.
 Previously, I worked as an undergraduate researcher at [UKs][uky] [Vis
 Center][vis] from January 2014 to May 2016. In the summer of 2014, I worked at
 [UNCCs][uncc] [ViaLab][vialab], under the direction of [Dr. Richard
-Souvenir][souvenir].
-
-You can keep up with my work on [Semantic Scholar](https://www.semanticscholar.org/author/Connor-Greenwell/2121759).
+Souvenir][souvenir], as part of a NSF REU.
 
 # Research Interests
 
@@ -21,6 +21,13 @@ You can keep up with my work on [Semantic Scholar](https://www.semanticscholar.o
 - Generative Models
 - Deep Learning
 
+# Links
+
+- [email](mailto:connor<at>cs<dot>uky<dot>edu)
+- [Google Scholar](https://scholar.google.com/citations?user=-VbQHygAAAAJ)
+- [Semantic Scholar](https://www.semanticscholar.org/author/Connor-Greenwell/2121759)
+- [Github](https://github.com/connorgreenwell)
+- [Twitter (I'm not very active...)](https://twitter.com/csgreenwell)
 
 [uky]: http://uky.edu/ "University of Kentucky"
 [csdept]: http://cs.uky.edu/ "Department of Computer Science"

@@ -8,11 +8,14 @@
 </header>
 
 {{ $pager := (.Paginator 5) }}
-{{ range $index, $page := $pager.Pages }}
+{{ $pages := $pager.Pages }}
+{{ $len := len $pages }}
+
+{{ range $index, $page := $pages }}
 
 {{ $page.Render "summary" }}
 
-{{ if ne (add $index 1) $pager.PageSize }}
+{{ if ne (add $index 1) $len }}
 <hr>
 {{ end }}
 

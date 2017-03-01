@@ -16,9 +16,7 @@ venue_short: "WACV"
 thumbnail: "deeptransient/splice.png"
 ---
 
-<figure>
-    <img src="/img/deeptransient/cartoon.png">
-</figure>
+{{< figure src="/img/deeptransient/splice.png" >}}
 
 ## Abstract
 
