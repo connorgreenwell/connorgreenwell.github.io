@@ -1,0 +1,20 @@
+{{ partial "header.html" . }}
+{{ partial "navbar.html" . }}
+
+<article>
+<header>
+    <h1>{{ .Title }}</h1>
+    <p>
+				Posted on:
+        <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+            {{ .Date.Format "2006-01-02" }}
+        </time>.
+    </p>
+
+</header>
+
+{{ .Content }}
+
+</article>
+
+{{ partial "footer.html" . }}
