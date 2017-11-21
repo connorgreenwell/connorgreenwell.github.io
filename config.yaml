@@ -1,6 +1,7 @@
 baseurl: "https://connorgreenwell.github.io/"
 languageCode: "en-us"
 title: "Connor Greenwell"
+theme: "connorgreenwell"
 
 author:
     name: "Connor Greenwell"
