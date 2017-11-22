@@ -16,6 +16,8 @@ venue_short: "WACV"
 thumbnail: "deeptransient/splice.png"
 ---
 
+{{< section "begin" >}}
+
 {{< figure src="/img/deeptransient/splice.png" >}}
 
 ## Abstract
@@ -31,3 +33,5 @@ transient attributes. We compare several methods for adapting an existing
 network architecture and present state-of-the-art results on two benchmark
 datasets. Our method is more accurate and significantly faster than all
 previous methods, enabling real-world applications.
+
+{{< section "end" >}}

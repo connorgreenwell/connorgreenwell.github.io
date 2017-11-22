@@ -1,7 +1,6 @@
 baseurl: "https://connorgreenwell.github.io/"
-languageCode: "en-us"
 title: "Connor Greenwell"
-theme: "connorgreenwell"
+theme: "hugo-tufte"
 
 author:
     name: "Connor Greenwell"
@@ -9,28 +8,20 @@ author:
     twitter: "csgreenwell"
     cv: "/pdfs/cv.pdf"
 
-    collaborators:
-        connor_greenwell:
-            name: "Greenwell, C."
-        nathan_jacobs:
-            name: "Jacobs, N."
-            website: "http://cs.uky.edu/~jacobs"
-        richard_souvenir:
-            name: "Souvenir, R."
-            website: "https://cis.temple.edu/~souvenir/"
-        scott_workman:
-            name: "Workman, S."
-            website: "http://cs.uky.edu/~scott"
-        ted_zhai:
-            name: "Zhai, M."
-            website: "http://cs.uky.edu/~ted/"
-        tariq_islam:
-            name: "Islam, M. T."
-            website: "http://cs.uky.edu/~tarik/"
-        ryan_baltenberger:
-            name: "Baltenberger, R."
-            website: "http://baltenberger.com/"
-        scott_spurlock:
-            name: "Spurlock, S."
-            website: "http://facstaff.elon.edu/sspurlock/"
-
+menu:
+    nav:
+        - name: "Home"
+          weight: -110
+          url: "/"
+        - name: "About Me"
+          weight: -100
+          url: "/about"
+        - name: "Publications"
+          weight: -90
+          url: "/publications"
+        - name: "Blog"
+          weight: -80
+          url: "/blog"
+        - name: "CV"
+          weight: -70
+          url: "/pdfs/cv.pdf"

@@ -18,6 +18,8 @@ downloads:
     website: http://geofaces.csr.uky.edu/
 ---
 
+{{< section "begin" >}}
+
 <figure>
     <img src="/img/geofaces/world-beard-grid.png">
 </figure>
@@ -40,3 +42,5 @@ distribution of ethnicity within large urban areas in comparison to manually
 collected U.S. census data. In addition, by applying automated hierarchical
 clustering to facial attribute similarity, we find a large degree of overlap
 between discovered regional clusters and geographical and national boundaries.
+
+{{< section "end" >}}

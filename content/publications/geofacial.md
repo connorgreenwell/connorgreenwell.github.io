@@ -18,6 +18,8 @@ downloads:
     website: http://geofaces.csr.uky.edu/
 ---
 
+{{< section "begin" >}}
+
 <figure>
     <img src="/img/geofaces/overview.jpg">
 </figure>
@@ -36,3 +38,5 @@ resulting visualizations, confirm prior expectations, such as the predominance
 of ethnically Asian faces in Asia, while others highlight novel information
 that can be obtained with this type of analysis, such as the major city with
 the highest percentage of people with a mustache.
+
+{{< section "end" >}}

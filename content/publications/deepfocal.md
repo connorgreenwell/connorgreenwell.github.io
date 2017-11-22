@@ -23,7 +23,9 @@ downloads:
     <img src="/img/deepfocal/cartoon.png">
 </figure>
 
-## Abstract
+{{< section class="" >}}
+
+# Abstract
 
 Estimating the focal length of an image is an important preprocessing step for
 many applications. Despite this, existing methods for single-view focal length
@@ -36,3 +38,5 @@ using only raw pixel intensities as input features. We present quantitative
 results that demonstrate the ability of our technique to estimate the focal
 length with comparisons against several baseline methods, including an
 automatic method which uses orthogonal vanishing points.
+
+{{< section "end" >}}
