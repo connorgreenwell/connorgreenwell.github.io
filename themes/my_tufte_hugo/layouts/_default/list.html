@@ -1,0 +1,31 @@
+{{ partial "header.html" . }}
+
+<section>
+
+<h1>{{ .Title }}</h1>
+
+{{.Content}}
+
+<hr>
+
+<ul>
+{{ range .Pages }}
+<li>
+  <p>
+  <a href="{{ .Permalink }}">{{ if .Draft }}DRAFT: {{end}}{{ .Title | markdownify }}</a>
+  <em><time class="date-meta">{{ .Date.Format "Jan 2, 2006" }}</time></em>
+  </p>
+
+  <p> 
+  {{ .Summary }} 
+  {{ if .Truncated }}
+  <em><a href="{{ .RelPermalink }}">Read More…</a></em>
+  {{ end }}
+  </p>
+</li>
+{{ end }}
+</ul>
+
+</section>
+
+{{ partial "footer.html" . }}

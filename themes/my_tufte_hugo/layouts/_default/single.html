@@ -1,0 +1,10 @@
+{{ partial "header.html" . }}
+
+<section>
+<h1>{{ if .Draft }}DRAFT{{ end }}{{ .Title }}</h1>
+<p class="subtitle">{{ .Date.Format "January 2, 2006" }}</p>
+
+{{ .Content }}
+</section>
+
+{{ partial "footer.html" . }}

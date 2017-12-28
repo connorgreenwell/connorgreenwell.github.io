@@ -1,0 +1,9 @@
+<nav class="menu">
+<ul>
+{{ range .Site.Menus.nav  }}
+    <li>
+        <a href="{{ .URL }}">{{ .Name }}</a>
+    </li>
+{{ end }}
+</ul>
+</nav>
