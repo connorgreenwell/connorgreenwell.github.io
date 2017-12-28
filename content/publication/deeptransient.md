@@ -1,24 +1,21 @@
 ---
 date: 2016-06-28
-selected: true
 
 title: "A Fast Method for Estimating Transient Scene Attributes"
-authors:
-    - ryan_baltenberger
-    - ted_zhai
-    - connor_greenwell
-    - scott_workman 
-    - nathan_jacobs
+authors: "Ryan Baltenberger, Menghua Zhai, Connor Greenwell, Scott Workman, Nathan Jacobs"
 
 venue: "IEEE Winter Conference on Applications of Computer Vision (WACV)"
 venue_short: "WACV"
 
-thumbnail: "deeptransient/splice.png"
+downloads:
+  pdf: "http://cs.uky.edu/~jacobs/papers/baltenberger2016transient.pdf"
+
 ---
 
-{{< section "begin" >}}
-
-{{< figure src="/img/deeptransient/splice.png" >}}
+{{< figure 
+  src="/img/deeptransient/splice.png" 
+  type="full"
+>}}
 
 ## Abstract
 
@@ -34,4 +31,10 @@ network architecture and present state-of-the-art results on two benchmark
 datasets. Our method is more accurate and significantly faster than all
 previous methods, enabling real-world applications.
 
-{{< section "end" >}}
+## Paper Download 
+
+{{< figure 
+  src="/img/deeptransient/baltenberger2016transient.png" 
+  type="full"
+  link="http://cs.uky.edu/~jacobs/papers/baltenberger2016transient.pdf"
+>}}

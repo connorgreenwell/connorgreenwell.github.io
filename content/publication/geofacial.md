@@ -2,27 +2,20 @@
 date: 2015-06-28
 
 title: "Large-Scale Geo-Facial Image Analysis"
-authors:
-    - tariq_islam
-    - connor_greenwell
-    - richard_souvenir
-    - nathan_jacobs
+authors: "Mohammad T Islam, Connor Greenwell, Richard Souvenir, Nathan Jacobs"
 
 venue: "EURASIP Journal on Image and Video Processing"
 venue_short: "EURASIP"
 
-thumbnail: "geofaces/overview.jpg"
-
 downloads:
-    pdf: "pdfs/islam2015geofacial.pdf"
+    pdf: "https://www.researchgate.net/profile/Richard_Souvenir/publication/279224931_Large-scale_geo-facial_image_analysis/links/56f3486a08ae38d7109a57d0.pdf"
     website: http://geofaces.csr.uky.edu/
 ---
 
-{{< section "begin" >}}
-
-<figure>
-    <img src="/img/geofaces/overview.jpg">
-</figure>
+{{< figure
+    src="/img/geofaces/overview.jpg"
+    type="full"
+>}}
 
 ## Abstract
 
@@ -39,4 +32,10 @@ of ethnically Asian faces in Asia, while others highlight novel information
 that can be obtained with this type of analysis, such as the major city with
 the highest percentage of people with a mustache.
 
-{{< section "end" >}}
+## Paper Download
+
+{{< figure
+    src="/img/geofaces/islam2015geofacial.png"
+    type="full"
+    link="https://www.researchgate.net/profile/Richard_Souvenir/publication/279224931_Large-scale_geo-facial_image_analysis/links/56f3486a08ae38d7109a57d0.pdf"
+>}}

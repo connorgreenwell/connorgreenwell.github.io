@@ -2,27 +2,20 @@
 date: 2014-06-28
 
 title: "GeoFaceExplorer: Exploring the Geo-Dependence of Facial Attributes"
-authors:
-    - connor_greenwell
-    - scott_spurlock
-    - richard_souvenir
-    - nathan_jacobs
+authors: "Connor Greenwell, Scott Spurlock, Richard Souvenir, Nathan Jacobs"
 
 venue: "ACM SIGSPATIAL International Workshop on Crowdsourced and Volunteered Geographic Information (GEOCROWD)"
 venue_short: "ACM SIGSPATIAL (GEOCROWD)"
 
-thumbnail: "geofaces/world-beard-grid.png"
-
 downloads:
-    pdf: "pdfs/greenwell2014geofaceexplorer.pdf"
+    pdf: "http://cs.uky.edu/~jacobs/papers/greenwell2014faceattributes.pdf"
     website: http://geofaces.csr.uky.edu/
 ---
 
-{{< section "begin" >}}
-
-<figure>
-    <img src="/img/geofaces/world-beard-grid.png">
-</figure>
+{{< figure
+    src="/img/geofaces/world-beard-grid.png"
+    type="full"
+>}}
 
 ## Abstract
 
@@ -43,4 +36,10 @@ collected U.S. census data. In addition, by applying automated hierarchical
 clustering to facial attribute similarity, we find a large degree of overlap
 between discovered regional clusters and geographical and national boundaries.
 
-{{< section "end" >}}
+## Paper Download
+
+{{< figure
+    src="/img/geofaces/greenwell2014geofaceexplorer.png"
+    type="full"
+    link="http://cs.uky.edu/~jacobs/papers/greenwell2014faceattributes.pdf"
+>}}

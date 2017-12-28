@@ -2,30 +2,20 @@
 date: 2015-06-28
 
 title: "DeepFocal: A Method for Direct Focal Length Estimation"
-authors:
-    - scott_workman
-    - connor_greenwell
-    - ted_zhai
-    - ryan_baltenberger
-    - nathan_jacobs
+authors: "Scott Workman, Connor Greenwell, Menghua Zhai, Ryan Baltenberger, Nathan Jacobs"
 
 venue: "International Conference on Image Processing (ICIP)"
 venue_short: "ICIP"
 
-thumbnail: "deepfocal/cartoon.png"
-pdf_preview: "workman2015deepfocal.jpg"
-
 downloads:
-    pdf: "pdfs/workman2015deepfocal.pdf"
+    pdf: "http://cs.engr.uky.edu/~scott/resources/deepfocal.pdf"
 ---
 
-<figure>
-    <img src="/img/deepfocal/cartoon.png">
-</figure>
+{{< figure 
+  src="/img/deepfocal/cartoon.png" 
+>}}
 
-{{< section class="" >}}
-
-# Abstract
+## Abstract
 
 Estimating the focal length of an image is an important preprocessing step for
 many applications. Despite this, existing methods for single-view focal length
@@ -39,4 +29,10 @@ results that demonstrate the ability of our technique to estimate the focal
 length with comparisons against several baseline methods, including an
 automatic method which uses orthogonal vanishing points.
 
-{{< section "end" >}}
+## Paper Download 
+
+{{< figure 
+  src="/img/deepfocal/workman2015deepfocal.png" 
+  type="full"
+  link="http://cs.engr.uky.edu/~scott/resources/deepfocal.pdf"
+>}}
