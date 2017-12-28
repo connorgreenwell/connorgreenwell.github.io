@@ -1,24 +1,18 @@
 baseurl: "https://connorgreenwell.github.io/"
 title: "Connor Greenwell"
-theme: "hugo-tufte"
+theme: "my_tufte_hugo"
 
 author:
     name: "Connor Greenwell"
-    github: "connorgreenwell"
-    twitter: "csgreenwell"
-    cv: "/pdfs/cv.pdf"
 
 menu:
     nav:
         - name: "Home"
           weight: -110
           url: "/"
-        - name: "About Me"
-          weight: -100
-          url: "/about"
         - name: "Publications"
           weight: -90
-          url: "/publications"
+          url: "/publication"
         - name: "Blog"
           weight: -80
           url: "/blog"
