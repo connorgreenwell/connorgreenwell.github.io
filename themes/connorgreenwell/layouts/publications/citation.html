@@ -1,0 +1,20 @@
+{{ $collabs := .Site.Author.collaborators }}
+{{ range $author := .Params.authors }}
+{{ $collab := (index $collabs $author) }}
+{{ if $collab.website }}
+    <a href="{{ $collab.website }}">{{ $collab.name }}</a>
+{{ else }}
+    {{ $collab.name }}, 
+{{ end }}
+{{ end }}
+
+"<a href="{{ .Permalink }}">{{ .Title }}</a>".
+{{ .Params.venue }}.
+
+<time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+    {{ .Date.Format "2006" }}.
+</time>
+
+{{ range $key, $url := .Params.downloads }}
+<a href="{{ $url }}">[{{ $key }}]</a>
+{{ end }}
