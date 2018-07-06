@@ -1,0 +1,37 @@
+{{ partial "header.html" . }}
+
+<section>
+
+<h1>{{ .Title }}</h1>
+
+{{.Content}}
+
+<hr>
+
+{{ range .Pages.GroupByDate "2006" }}
+<h2>{{ .Key }}</h2>
+<ul>
+{{ range .Pages }}
+<li>
+  <p>
+  <em>{{ .Params.authors }}</em>.
+  <a href="{{ .Permalink }}">
+  "{{ .Title | markdownify }}".
+  </a>
+  In: ({{ .Params.venue }})
+
+  {{ if .Params.downloads }}
+    {{ range $key, $value := .Params.downloads }}
+    <strong>[<a href="{{ $value }}">{{ $key }}</a>]</strong>
+    {{ end }}
+  {{ end }}
+  
+  </p>
+</li>
+{{ end }}
+</ul>
+{{ end }}
+
+</section>
+
+{{ partial "footer.html" . }}

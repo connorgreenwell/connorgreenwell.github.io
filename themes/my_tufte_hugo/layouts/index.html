@@ -1,0 +1,23 @@
+{{ partial "header.html" . }}
+
+<section>
+
+<h1>{{ .Title }}</h1>
+
+{{.Content}}
+
+<hr>
+
+<h2>Recent Events</h2>
+<ul>
+{{ range where .Pages "Section" "news" }}
+<li>
+  {{ if .Draft }}DRAFT: {{end}}{{ .Title | markdownify }}
+  <em><time class="date-meta">{{ .Date.Format "Jan 2, 2006" }}</time></em>
+</li>
+{{ end }}
+</ul>
+
+</section>
+
+{{ partial "footer.html" . }}
