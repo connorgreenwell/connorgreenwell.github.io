@@ -39,3 +39,15 @@ the highest percentage of people with a mustache.
     type="full"
     link="https://www.researchgate.net/profile/Richard_Souvenir/publication/279224931_Large-scale_geo-facial_image_analysis/links/56f3486a08ae38d7109a57d0.pdf"
 >}}
+
+## Bibtex
+
+    @article{islam2015largescale,
+      title={{Large-Scale Geo-Facial Image Analysis}},
+      author={Mohammad T Islam and Connor Greenwell and Richard Souvenir
+      and Nathan Jacobs},
+      journal={EURASIP Journal on Image and Video Processing},
+      year=2015,
+      publisher={Springer},
+      keywords = {journal}
+    }

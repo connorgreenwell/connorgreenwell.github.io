@@ -43,3 +43,14 @@ between discovered regional clusters and geographical and national boundaries.
     type="full"
     link="http://cs.uky.edu/~jacobs/papers/greenwell2014faceattributes.pdf"
 >}}
+
+## Bibtex
+
+    @inproceedings{greenwell2014faceattributes,
+      author={Connor Greenwell and Scott Spurlock and Richard Souvenir and Nathan Jacobs},
+      title={{GeoFaceExplorer: Exploring the Geo-Dependence of Facial Attributes}},
+      year=2014,
+      booktitle={{ACM SIGSPATAL International Workshop on Crowdsourced and Volunteered Geographic Information (GEOCROWD)}},
+      keywords={workshop}
+    }
+
