@@ -1,0 +1,20 @@
+{{ define "main" }}
+<article>
+    <header>
+        <h1>{{.Title}}</h1>
+    </header>
+    {{.Content}}
+</article>
+
+{{ range .Pages.GroupByDate "2006" }}
+<h2>{{ .Key }}</h2>
+{{ range .Pages }}
+<p>
+    {{ .Params.authors }}.
+    <a href="{{.Permalink}}">"{{.Title}}"</a>.
+    In: <i>{{ .Params.venue }}</i>.
+</p>
+{{ end }}
+{{ end }}
+
+{{ end }}

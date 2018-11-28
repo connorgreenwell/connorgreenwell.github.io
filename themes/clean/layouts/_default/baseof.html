@@ -1,0 +1,32 @@
+<html>
+
+{{- partial "head.html" . -}}
+
+<body>
+
+<header>
+{{- block "header" . -}}
+{{- partial "header.html" . -}}
+{{- end -}}
+</header>
+
+<nav>
+{{- block "nav" . -}}
+{{- partial "nav.html" . -}}
+{{- end -}}
+</nav>
+
+<main>
+{{- block "main" . }}{{- end }}
+</main>
+
+<hr>
+
+<footer>
+{{- block "footer" . -}}
+{{- partial "footer.html" . -}}
+{{- end -}}
+</footer>
+
+</body>
+</html>

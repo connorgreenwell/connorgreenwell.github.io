@@ -1,0 +1,4 @@
+baseURL = "http://connorgreenwell.com/"
+languageCode = "en-us"
+title = "Connor Greenwell"
+theme = "clean"
