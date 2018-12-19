@@ -2,3 +2,5 @@ baseURL = "http://connorgreenwell.com/"
 languageCode = "en-us"
 title = "Connor Greenwell"
 theme = "clean"
+
+googleAnalytics = "UA-131229535-1"
