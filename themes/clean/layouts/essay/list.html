@@ -1,0 +1,22 @@
+{{ define "main" }}
+<article>
+    <header>
+        <h1>{{.Title}}</h1>
+    </header>
+    {{.Content}}
+</article>
+
+{{ range .Pages }}
+<article>
+    <header>
+    <h1>{{.Title}}</h1>
+    </header>
+
+    <p>
+    {{.Summary}}
+    <a href="{{.Permalink}}">(Keep reading)</a>
+    </p>
+</article>
+{{ end }}
+
+{{ end }}
