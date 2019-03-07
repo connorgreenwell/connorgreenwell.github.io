@@ -11,8 +11,15 @@
 {{ range .Pages }}
 <p>
     {{ .Params.authors }}.
-    <a href="{{.RelPermalink}}">"{{.Title}}"</a>.
+    <strong>"{{.Title}}"</strong>.
+    <!---<a href="{{.RelPermalink}}">"{{.Title}}"</a>.-->
     In: <i>{{ .Params.venue }}</i>.
+    {{ if isset .Params.downloads "pdf" }} 
+    <a href="{{ .Params.downloads.pdf }}">[pdf]</a> 
+    {{ end }}
+    {{ if isset .Params.downloads "website" }} 
+    <a href="{{ .Params.downloads.website }}">[project]</a> 
+    {{ end }}
 </p>
 {{ end }}
 {{ end }}
