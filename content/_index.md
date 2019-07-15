@@ -4,8 +4,8 @@ title: "Bio"
 
 Connor is a PhD student in the Department of Computer Science at the University of Kentucky, where he is advised by [Dr. Nathan Jacobs][jacobs].
 His research interests involve computer vision and machine learning; specifically using deep learning to make sense of geographic and temporal patterns in large scale collections of photographs.
-Connor received his B.S. in Computer Science and Mathematics from the University of Kentucky.
-Previously he interned at Oak Ridge National Labs and at the University of North Carolina at Charlotte.
+Connor earned his BS in Computer Science and Mathematics from the University of Kentucky.
+Previously he has interned at Oak Ridge National Laboratory and at the University of North Carolina at Charlotte.
 Connor lives in Lexington, KY with his wife Abbie, their two dogs Tesla and Hopper, and their cat Jellybean.
 
 ## Links
