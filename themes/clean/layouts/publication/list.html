@@ -6,14 +6,13 @@
     {{.Content}}
 </article>
 
-{{ range .Pages.GroupByDate "2006" }}
-<h2>{{ .Key }}</h2>
 {{ range .Pages }}
 <p>
     {{ .Params.authors }}.
     <strong>"{{.Title}}"</strong>.
     <!---<a href="{{.RelPermalink}}">"{{.Title}}"</a>.-->
     In: <i>{{ .Params.venue }}</i>.
+    {{ .Date.Format "2006" }}.
     {{ if isset .Params.downloads "pdf" }} 
     <a href="{{ .Params.downloads.pdf }}">[pdf]</a> 
     {{ end }}
@@ -21,7 +20,6 @@
     <a href="{{ .Params.downloads.website }}">[project]</a> 
     {{ end }}
 </p>
-{{ end }}
 {{ end }}
 
 {{ end }}
