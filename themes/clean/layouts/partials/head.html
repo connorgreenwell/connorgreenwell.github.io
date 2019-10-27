@@ -5,6 +5,14 @@
 
     <link href="/css/style.css" rel="stylesheet" type="text/css" media="all">
 
+    {{ if isset .Params "background_color" }}
+    <style>
+    body {
+        background-color: {{ .Params.background_color }};
+    }
+    </style>
+    {{ end }}
+
     {{ template "_internal/google_analytics_async.html" . }}
 
 </head>

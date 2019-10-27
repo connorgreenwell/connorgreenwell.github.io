@@ -7,6 +7,9 @@ authors: "Tawfiq Salem, Connor Greenwell, Hunter Blanton, and Nathan Jacobs"
 venue: "IEEE International Geoscience and Remote Sensing Symposium"
 venue_short: "IGARSS"
 
+downloads:
+    pdf: "https://arxiv.org/pdf/1909.06928.pdf"
+
 ---
 
 ## Bibtex

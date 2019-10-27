@@ -1,5 +1,6 @@
 ---
 title: "Research Art"
+background_color: "#B50100"
 ---
 
 Periodically while doing research or making figures for slides/papers, I make

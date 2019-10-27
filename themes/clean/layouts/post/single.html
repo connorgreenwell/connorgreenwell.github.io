@@ -2,7 +2,10 @@
 <article>
     <header>
         <h1>{{.Title}}</h1>
-        {{.Date.Format "January 2, 2006"}}
+        {{.Date.Format "2 January 2006"}}
+        {{ if isset .Params "location" }}
+            &mdash; {{ .Params.location }}
+        {{ end }}
     </header>
     {{.Content}}
 </article>

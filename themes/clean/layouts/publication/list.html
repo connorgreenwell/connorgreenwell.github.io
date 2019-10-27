@@ -11,7 +11,7 @@
     {{ .Params.authors }}.
     <strong>"{{.Title}}"</strong>.
     <!---<a href="{{.RelPermalink}}">"{{.Title}}"</a>.-->
-    In: <i>{{ .Params.venue }}</i>.
+    <i>{{ .Params.venue }}</i>,
     {{ .Date.Format "2006" }}.
     {{ if isset .Params.downloads "pdf" }} 
     <a href="{{ .Params.downloads.pdf }}">[pdf]</a> 
