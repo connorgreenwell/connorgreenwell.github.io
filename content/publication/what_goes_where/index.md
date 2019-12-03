@@ -4,6 +4,7 @@ date: 2018-05-04
 title: "What Goes Where: Predicting Object Distributions From Above"
 authors: "Connor Greenwell, Scott Workman, Nathan Jacobs"
 
+type: "Conference"
 venue: "IEEE International Geoscience and Remote Sensing Symposium"
 venue_short: "IGARSS"
 

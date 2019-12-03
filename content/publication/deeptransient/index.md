@@ -4,6 +4,7 @@ date: 2016-06-28
 title: "A Fast Method for Estimating Transient Scene Attributes"
 authors: "Ryan Baltenberger, Menghua Zhai, Connor Greenwell, Scott Workman, Nathan Jacobs"
 
+type: "Conference"
 venue: "IEEE Winter Conference on Applications of Computer Vision"
 venue_short: "WACV"
 

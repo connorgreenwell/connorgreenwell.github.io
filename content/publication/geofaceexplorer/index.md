@@ -4,6 +4,7 @@ date: 2014-06-28
 title: "GeoFaceExplorer: Exploring the Geo-Dependence of Facial Attributes"
 authors: "Connor Greenwell, Scott Spurlock, Richard Souvenir, Nathan Jacobs"
 
+type: "Workshop"
 venue: "ACM SIGSPATIAL International Workshop on Crowdsourced and Volunteered Geographic Information (GEOCROWD)"
 venue_short: "ACM SIGSPATIAL (GEOCROWD)"
 

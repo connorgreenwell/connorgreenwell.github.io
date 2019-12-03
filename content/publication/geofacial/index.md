@@ -4,6 +4,7 @@ date: 2015-06-28
 title: "Large-Scale Geo-Facial Image Analysis"
 authors: "Mohammad T Islam, Connor Greenwell, Richard Souvenir, Nathan Jacobs"
 
+type: "Journal"
 venue: "EURASIP Journal on Image and Video Processing"
 venue_short: "EURASIP"
 

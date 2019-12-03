@@ -12,8 +12,6 @@ Connor lives in Lexington, KY with his wife Abbie, their two dogs Tesla and Hopp
 
 - [Send me email](mailto:connor<at>cs<dot>uky<dot>edu)
 - <a itemprop="sameAs" content="https://orcid.org/0000-0003-1071-8158" href="https://orcid.org/0000-0003-1071-8158" target="orcid.widget" rel="noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1em;margin-right:.5em;" alt="ORCID iD icon">orcid.org/0000-0003-1071-8158</a>
-- [Google Scholar](https://scholar.google.com/citations?user=-VbQHygAAAAJ)
-- [Semantic Scholar](https://www.semanticscholar.org/author/Connor-Greenwell/2121759)
 - [Github](https://github.com/connorgreenwell)
 - [neato art stuff](/art/)
 

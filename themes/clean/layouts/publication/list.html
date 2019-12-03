@@ -3,23 +3,31 @@
     <header>
         <h1>{{.Title}}</h1>
     </header>
+
     {{.Content}}
+
+    {{ range .Pages.GroupByParam "type" }}
+    <section>
+        <header>
+            <h1>{{.Key}}</h1>
+        </header>
+        {{ range .Pages }}
+        <p>
+            {{ .Params.authors }}.
+            <strong>"{{.Title}}"</strong>.
+            <!---<a href="{{.RelPermalink}}">"{{.Title}}"</a>.-->
+            <i>{{ .Params.venue }}</i>,
+            {{ .Date.Format "2006" }}.
+            {{ if isset .Params.downloads "pdf" }} 
+            <a href="{{ .Params.downloads.pdf }}">[pdf]</a> 
+            {{ end }}
+            {{ if isset .Params.downloads "website" }} 
+            <a href="{{ .Params.downloads.website }}">[project]</a> 
+            {{ end }}
+        </p>
+        {{ end }}
+    </section>
+    {{ end }}
+
 </article>
-
-{{ range .Pages }}
-<p>
-    {{ .Params.authors }}.
-    <strong>"{{.Title}}"</strong>.
-    <!---<a href="{{.RelPermalink}}">"{{.Title}}"</a>.-->
-    <i>{{ .Params.venue }}</i>,
-    {{ .Date.Format "2006" }}.
-    {{ if isset .Params.downloads "pdf" }} 
-    <a href="{{ .Params.downloads.pdf }}">[pdf]</a> 
-    {{ end }}
-    {{ if isset .Params.downloads "website" }} 
-    <a href="{{ .Params.downloads.website }}">[project]</a> 
-    {{ end }}
-</p>
-{{ end }}
-
 {{ end }}

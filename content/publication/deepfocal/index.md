@@ -4,6 +4,7 @@ date: 2015-06-28
 title: "DeepFocal: A Method for Direct Focal Length Estimation"
 authors: "Scott Workman, Connor Greenwell, Menghua Zhai, Ryan Baltenberger, Nathan Jacobs"
 
+type: "Conference"
 venue: "International Conference on Image Processing"
 venue_short: "ICIP"
 
