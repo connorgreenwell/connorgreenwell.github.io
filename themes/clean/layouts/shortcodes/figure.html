@@ -1,0 +1,10 @@
+<figure>
+{{ .Inner | markdownify }}
+
+{{ with .Get "caption"}}
+<figcaption>
+Figure: {{.}}
+</figcaption>
+{{ end }}
+
+</figure>
