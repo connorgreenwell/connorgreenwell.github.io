@@ -18,11 +18,8 @@
             <!---<a href="{{.RelPermalink}}">"{{.Title}}"</a>.-->
             <i>{{ .Params.venue }}</i>,
             {{ .Date.Format "2006" }}.
-            {{ if isset .Params.downloads "pdf" }} 
-            <a href="{{ .Params.downloads.pdf }}">[pdf]</a> 
-            {{ end }}
-            {{ if isset .Params.downloads "website" }} 
-            <a href="{{ .Params.downloads.website }}">[project]</a> 
+            {{ range $key, $val := .Params.downloads }}
+                <a href="{{ $val }}">[{{ $key }}]</a>
             {{ end }}
         </p>
         {{ end }}

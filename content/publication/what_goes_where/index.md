@@ -10,6 +10,7 @@ venue_short: "IGARSS"
 
 downloads:
   pdf: "https://arxiv.org/pdf/1808.00995.pdf"
+  bibtex: "what_goes_where/greenwell2018objects.bibtex"
 
 ---
 
@@ -33,15 +34,3 @@ being trained without manual annotations.
   width="100%"
   link="https://arxiv.org/pdf/1808.00995.pdf"
 >}}
-
-## Bibtex
-
-```
-@inproceedings{greenwell2018objects,
-  author = {Greenwell, Connor and Workman, Scott and Jacobs, Nathan},
-  title = {What Goes Where: Predicting Object Distributions From Above},
-  year = {2018},
-  booktitle = {IEEE International Geoscience and Remote Sensing Symposium (IGARSS)},
-  annotation = {CAREER}
-}
-```

@@ -10,6 +10,7 @@ venue_short: "ICIP"
 
 downloads:
     pdf: "http://cs.engr.uky.edu/~scott/resources/deepfocal.pdf"
+    bibtex: "deepfocal/workman2015deepfocal.bibtex"
 ---
 
 {{< figure 
@@ -38,14 +39,3 @@ automatic method which uses orthogonal vanishing points.
   width="100%"
   link="http://cs.engr.uky.edu/~scott/resources/deepfocal.pdf"
 >}}
-
-## Bibtex
-
-    @inproceedings{workman2015deepfocal,
-      author = {Scott Workman and Connor Greenwell and Menghua Zhai and Ryan
-        Baltenberger and Nathan Jacobs},
-      title = {{DeepFocal: A Method for Direct Focal Length Estimation}},
-      year = 2015,
-      booktitle = {{International Conference on Image Processing}},
-      keywords = {conference}
-    }

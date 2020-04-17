@@ -11,6 +11,7 @@ venue_short: "ACM SIGSPATIAL (GEOCROWD)"
 downloads:
     pdf: "http://cs.uky.edu/~jacobs/papers/greenwell2014faceattributes.pdf"
     website: http://geofaces.csr.uky.edu/
+    bibtex: "geofaceexplorer/greenwell2014faceattributes.bibtex"
 ---
 
 {{< figure
@@ -44,14 +45,3 @@ between discovered regional clusters and geographical and national boundaries.
     width="100%"
     link="http://cs.uky.edu/~jacobs/papers/greenwell2014faceattributes.pdf"
 >}}
-
-## Bibtex
-
-    @inproceedings{greenwell2014faceattributes,
-      author={Connor Greenwell and Scott Spurlock and Richard Souvenir and Nathan Jacobs},
-      title={{GeoFaceExplorer: Exploring the Geo-Dependence of Facial Attributes}},
-      year=2014,
-      booktitle={{ACM SIGSPATAL International Workshop on Crowdsourced and Volunteered Geographic Information (GEOCROWD)}},
-      keywords={workshop}
-    }
-

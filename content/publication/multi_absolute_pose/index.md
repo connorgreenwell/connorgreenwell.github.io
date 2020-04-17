@@ -10,8 +10,3 @@ venue_short: "VISLOC-SLAM, CVPR 2020"
 
 ---
 
-## Bibtex
-
-```
-COMING SOON
-```

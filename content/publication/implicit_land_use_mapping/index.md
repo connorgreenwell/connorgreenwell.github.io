@@ -8,15 +8,8 @@ type: "Workshop"
 venue: "IEEE Applied Imagery Pattern Recognition"
 venue_short: "AIPR"
 
+downloads:
+  bibtex: "implicit_land_use_mapping/greenwell2019implicit.bibtex"
+
 ---
 
-## Bibtex
-
-```
-@inproceedings{greenwell2019implicit,
-  author = {Greenwell, Connor and Workman, Scott and Jacobs, Nathan},
-  title = {Implicit Land Use Mapping Using Social Media Imagery},
-  year = {2019},
-  booktitle = {Applied Imagery Pattern Recognition (AIPR)},
-}
-```

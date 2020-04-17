@@ -10,6 +10,7 @@ venue_short: "WACV"
 
 downloads:
   pdf: "http://cs.uky.edu/~jacobs/papers/baltenberger2016transient.pdf"
+  bibtex: "deeptransient/baltenberger2016deeptransient.bibtex"
 
 ---
 
@@ -39,14 +40,3 @@ previous methods, enabling real-world applications.
   width="100%"
   link="http://cs.uky.edu/~jacobs/papers/baltenberger2016transient.pdf"
 >}}
-
-## Bibtex
-
-    @inproceedings{baltenberger2016deeptransient,
-      author = {Ryan Baltenberger and Menghua Zhai and Connor Greenwell
-        and Scott Workman and Nathan Jacobs},
-      title = {{A Fast Method for Estimating Transient Scene Attributes}},
-      year = 2016,
-      booktitle = {{IEEE Winter Conference on Applications of Computer Vision (WACV)}},
-      keywords = {conference}
-    }

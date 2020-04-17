@@ -11,17 +11,7 @@ venue_short: "BMVC"
 
 downloads:
   pdf: http://cs.uky.edu/%7eted/assets/pdfs/whenwhere.pdf
+  bibtex: "learning_geotemporal_features/zhai2018geotemporal.bibtex"
 
 ---
 
-## Bibtex
-
-```
-@inproceedings{zhai2018geotemporal,
-  title = {Learning Geo-Temporal Image Features},
-  author = {Zhai, Menghua and Salem, Tawfiq and Greenwell, Connor and Workman, Scott and Pless, Robert and Jacobs, Nathan},
-  annotation = {career,amos,webcam},
-  booktitle = {British Machine Vision Conference (BMVC)},
-  year = {2018}
-}
-```
