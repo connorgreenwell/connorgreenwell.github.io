@@ -2,7 +2,7 @@
 title: "About Me"
 ---
 
-Hi! I'm a PhD student in the Department of Computer Science at the University
+Hi! I'm a PhD candidate in the Department of Computer Science at the University
 of Kentucky, where I am advised by [Dr. Nathan Jacobs][jacobs]. My research
 interests intersect computer vision and remote sensing; specifically using deep
 learning and satellite imagery to study geo-temporal patterns in large
@@ -19,5 +19,5 @@ dogs Tesla and Hopper, and our cat Jellybean.
 - [Twitter](https://twitter.com/csgreenwell)
 - [neato art stuff](/art/)
 
-[jacobs]: http://cs.uky.edu/~jacobs/ "Dr. Nathan Jacobs"
+[jacobs]: https://jacobsn.github.io/ "Dr. Nathan Jacobs"
 [souvenir]: https://cis.temple.edu/~souvenir/ "Dr. Richard Souvenir"
