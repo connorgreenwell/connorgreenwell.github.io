@@ -17,7 +17,6 @@ Abbie, our two dogs Tesla and Hopper, and our cat Jellybean.
 - [Send me email](mailto:(firstname)<at>cs<dot>uky<dot>edu)
 - [Github](https://github.com/connorgreenwell)
 - [Twitter](https://twitter.com/csgreenwell)
-- [neato art stuff](/art/)
 
 [jacobs]: https://jacobsn.github.io/ "Dr. Nathan Jacobs"
 [mvrl]: http://mvrl.cs.uky.edu/ "MVRL @ UKY"
