@@ -4,3 +4,6 @@ title = "Connor Greenwell"
 theme = "clean"
 
 googleAnalytics = "foobar"
+
+[markup.goldmark.renderer]
+unsafe= true
