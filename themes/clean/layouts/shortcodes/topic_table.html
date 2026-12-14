@@ -1,0 +1,14 @@
+{{ $url := .Get 0 }}
+{{ $sep := .Get 1 }}
+{{ $.Scratch.Set "count" 0 }}
+
+<table>
+{{ range $row := getCSV $sep $url }}
+<tr>
+<td>{{ $url }}</td>
+<td>{{ $sep }}</td>
+<td>{{ $.Scratch.Get "count" }}</td>
+<td>foobar</td>
+</tr>
+{{ end }}
+</table>
