@@ -1,4 +1,8 @@
 body {
+    --gutter: 2rem;
+    --margin-width: 14rem;
+    --margin-space: calc(var(--gutter) + var(--margin-width));
+
     font-family: 'IBM Plex Serif', serif;
     font-size: 16px;
 
@@ -61,6 +65,24 @@ strong {
     font-weight: 600;
 }
 
+.article > header {
+    text-align: left;
+    overflow-wrap: anywhere;
+    margin-bottom: 1.5em;
+}
+
+.article > header h1 {
+    text-wrap: wrap;
+}
+
+.article .subtitle {
+    margin: 0.25em 0 0;
+    font-size: 1.25em;
+    line-height: 1.35;
+    font-style: italic;
+    text-align: left;
+}
+
 .byline {
     margin-top: 0.5em;
     font-size: 0.875em;
@@ -98,9 +120,14 @@ figure, .article-table {
     margin: 1.75rem 0;
 }
 
-/* Let wide content borrow up to 6rem from each page margin. */
-article > figure.wide, article > .article-table {
-    margin-inline: clamp(-6rem, 50% - 50vw + 1.5rem, 0rem);
+/* In a single column, wide content can extend to the page padding. */
+.article > figure.wide, .article > .article-table {
+    margin-inline: min(0rem, 50% - 50vw + 1.5rem);
+}
+
+figure.margin {
+    max-width: var(--margin-width);
+    margin-inline: auto;
 }
 
 figure {
@@ -170,49 +197,55 @@ figcaption strong, .article-table th {
     display: none;
 }
 
-.note-toggle:has(:checked) + .note {
+:where(.note-toggle:has(:checked)) + .note {
     display: block;
     margin: 0.75rem 1rem;
 }
 
-/* Center 40em of text with room on each side for a 14rem note, 2rem gap and 1.5rem padding. */
-@media (min-width: 75rem) {
-    .article {
-        display: flow-root;
+/* 40em of text, a 2rem gutter, a 14rem margin and 1.5rem padding per side. */
+@media (min-width: 59rem) {
+    /* Center the complete grid about the unchanged site header. */
+    main:has(> .article) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) var(--margin-width);
+        column-gap: var(--gutter);
+        margin-inline: calc(-0.5 * var(--margin-space));
     }
 
-    .note-toggle input, .note-toggle.unnumbered {
+    .article .note-toggle input, .article .note-toggle.unnumbered {
         display: none;
     }
 
-    .note-toggle {
+    .article .note-toggle {
         min-width: 0;
         padding-left: 0.1em;
         color: inherit;
     }
 
-    .note, .note-toggle:has(:checked) + .note {
+    .article .note {
         display: block;
+    }
+
+    /* Floats stack consecutive notes and margin figures without overlapping. */
+    .article > figure.margin, .article .note {
         float: right;
         clear: right;
-        width: 14rem;
-        margin: 0 -16rem 0.75rem 0;
+        width: var(--margin-width);
+        margin: 0 calc(-1 * var(--margin-space)) 1rem 0;
     }
 
-    .article > :is(figure, .article-table) {
+    .article > :is(header, figure.wide, .article-table, figure.standard:has(figcaption)) {
         clear: right;
+        margin-inline: 0 calc(-1 * var(--margin-space));
     }
 
-    /* Keep the caption in the right margin, aligned with the image's top. */
-    article > figure:has(figcaption) {
-        margin-inline-end: -16rem;
-        grid-template-columns: minmax(0, 1fr) 14rem;
-        gap: 2rem;
+    .article > figure.standard:has(figcaption) {
+        grid-template-columns: minmax(0, 1fr) var(--margin-width);
+        column-gap: var(--gutter);
     }
 
-    /* Extend the image to the table's right edge as space allows. */
-    article > figure.wide:has(figcaption) {
-        margin-inline-end: max(-22rem, 50% - 50vw + 1.5rem);
+    .article > figure.wide figcaption {
+        max-width: calc(100% - var(--margin-space));
     }
 }
 

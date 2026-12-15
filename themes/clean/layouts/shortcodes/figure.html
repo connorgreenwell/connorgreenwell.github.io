@@ -1,4 +1,8 @@
-<figure{{ if .Get "wide" }} class="wide"{{ end }}>
+{{- $size := .Get "size" | default (cond (.Get "wide") "wide" "standard") -}}
+{{- if not (in (slice "margin" "standard" "wide") $size) -}}
+    {{- errorf "Unknown figure size %q at %s" $size .Position -}}
+{{- end -}}
+<figure class="{{ $size }}">
     <div>{{ .Inner | markdownify }}</div>
     {{ with .Get "caption" }}
     {{ $.Page.Store.Add "figure" 1 }}
