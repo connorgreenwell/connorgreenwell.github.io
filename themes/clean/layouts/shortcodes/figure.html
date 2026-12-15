@@ -3,7 +3,16 @@
     {{- errorf "Unknown figure size %q at %s" $size .Position -}}
 {{- end -}}
 <figure class="{{ $size }}">
-    <div>{{ .Inner | markdownify }}</div>
+    <div class="figure-media">
+        {{- if .Get "mobile" -}}
+            <picture>
+                <source media="screen and (width < 35rem)" srcset="{{ .Get "mobile" }}">
+                {{ .Inner | markdownify }}
+            </picture>
+        {{- else -}}
+            {{ .Inner | markdownify }}
+        {{- end -}}
+    </div>
     {{ with .Get "caption" }}
     {{ $number := partial "number.html" (dict "item" $ "kind" "figure") }}
     <figcaption><strong>Fig. {{ $number }}.</strong> {{ . | markdownify }}</figcaption>

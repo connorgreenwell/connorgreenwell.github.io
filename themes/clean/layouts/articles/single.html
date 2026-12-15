@@ -15,4 +15,17 @@
     </header>
     {{.Content}}
 </article>
+{{ if .HasShortcode "figure" }}
+<dialog class="figure-viewer" aria-label="Enlarged figure">
+    <form method="dialog">
+        <button type="button" class="zoom">Zoom in</button>
+        <button autofocus>Close</button>
+    </form>
+    <div class="viewport" tabindex="0" role="region" aria-label="Figure">
+        <img alt="">
+    </div>
+    <div class="viewer-caption"></div>
+</dialog>
+<script type="module" src="/js/figures.js"></script>
+{{ end }}
 {{ end }}

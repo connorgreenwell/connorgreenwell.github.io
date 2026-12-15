@@ -35,6 +35,15 @@ The `caption` and `size` parameters are optional.
 The older `wide=true` option still works. On narrower screens, margin figures
 appear centered in the text and all captions move below their images.
 
+For a phone-specific version, add `mobile="roof-widths-mobile.svg"` to the
+opening shortcode. Below 560px, the browser uses that image with the same
+caption and alt text. Keep the subject and information equivalent.
+
+Tap or click a single unlinked image to enlarge it, or focus it and press Enter.
+Use **Zoom in** or **Fit image** to change scale. Pan by scrolling, swiping or
+using the arrow keys with the image region focused. Press Escape or **Close**
+to return. Images remain visible without JavaScript.
+
 ### Notes
 
 Place notes inline after the text they explain. Use `sidenote` for a numbered reference
@@ -55,7 +64,7 @@ still appear at the end of the article.
 Plain Markdown tables span both columns. To number a table and place its caption
 in the margin, add an attribute line immediately below the last row. Include
 `.wide` inside the braces to span both columns with the caption underneath.
-On phones, rows stack into label and value pairs using the column headings.
+Below 560px, rows stack into label and value pairs using the column headings.
 
 ```markdown
 | Roof width | Changed pixels |

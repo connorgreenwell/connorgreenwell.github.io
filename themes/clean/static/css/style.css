@@ -163,6 +163,108 @@ figure img {
     width: 100%;
 }
 
+.enlarge {
+    display: block;
+    position: relative;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: zoom-in;
+}
+
+.enlarge:focus-visible {
+    outline: 2px solid #ffe900;
+    outline-offset: 3px;
+}
+
+@media screen and (hover: none) {
+    .enlarge::after {
+        content: "⤢";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        font-size: 1rem;
+        width: 1.25rem;
+        line-height: 1.25rem;
+        background: rgb(0 34 66 / 75%);
+        color: white;
+    }
+}
+
+@media screen {
+    html:has(.figure-viewer[open]) { overflow: hidden; }
+}
+
+.figure-viewer[open] {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    padding: 0.75rem;
+    border: 0;
+    color: white;
+    background: #002b53;
+}
+
+.figure-viewer form {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+.figure-viewer button {
+    font: 1rem 'IBM Plex Sans', sans-serif;
+    color: inherit;
+    background: transparent;
+    border: 1px solid rgb(255 255 255 / 55%);
+    padding-inline: 1rem;
+    min-height: 2.75rem;
+    cursor: pointer;
+}
+
+.figure-viewer button:hover, .figure-viewer button:focus-visible {
+    color: #ffe900;
+    border-color: currentColor;
+}
+
+.figure-viewer .viewport {
+    display: flex;
+    flex: 1;
+    overflow: auto;
+    overscroll-behavior: contain;
+}
+
+.figure-viewer img {
+    flex: none;
+    width: 100%;
+    max-height: 100%;
+    margin: auto;
+    object-fit: contain;
+    cursor: zoom-in;
+}
+
+.figure-viewer .zoomed img {
+    width: 200%;
+    max-width: none;
+    max-height: 200%;
+    cursor: zoom-out;
+}
+
+.viewer-caption {
+    max-width: 40em;
+    margin-inline: auto;
+    font-size: 0.875rem;
+    max-height: 25%;
+    overflow: auto;
+}
+
+.viewer-caption:empty { display: none; }
+
 figcaption, .note {
     font-size: 0.875rem;
     line-height: 1.45;
@@ -183,20 +285,15 @@ figcaption strong, .article-table th {
     line-height: 1;
     color: #ffe900;
     text-align: center;
-    min-width: 1.5rem;
-}
-
-.note-toggle.unnumbered {
-    font-size: 1em;
-    vertical-align: baseline;
+    min-width: 2rem;
 }
 
 .note-toggle.unnumbered span::before {
-    content: "⊕";
+    content: "+";
 }
 
 .note-toggle.unnumbered :checked + span::before {
-    content: "⊖";
+    content: "−";
 }
 
 .note-toggle input {
@@ -205,23 +302,55 @@ figcaption strong, .article-table th {
     transform: translateY(-50%);
     margin: 0;
     width: 100%;
-    height: 1.5rem;
+    height: 2rem;
     opacity: 0;
     cursor: pointer;
-}
-
-.note-toggle:focus-within {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
 }
 
 .note {
     display: none;
 }
 
+@media screen and (width < 59rem) {
+    .note-toggle {
+        vertical-align: middle;
+    }
+
+    .note-toggle span {
+        display: inline-grid;
+        place-items: center;
+        width: 1.125rem;
+        height: 1.125rem;
+        border: 1px solid;
+        border-radius: 50%;
+        font-family: 'IBM Plex Sans', sans-serif;
+    }
+
+    .note-toggle.unnumbered span {
+        font-size: 1rem;
+    }
+
+    .note-toggle :focus-visible + span {
+        outline: 2px solid white;
+        outline-offset: 2px;
+    }
+
+    .note-toggle :checked + span {
+        background: #ffe900;
+        border-color: #ffe900;
+        color: #004989;
+    }
+
+    .note-toggle:has(:checked) + .note {
+        padding: 0.625rem 0.875rem;
+        border-left: 2px solid #ffe900;
+        background: rgb(0 0 0 / 12%);
+    }
+}
+
 :where(.note-toggle:has(:checked)) + .note {
     display: block;
-    margin: 0.75rem 1rem;
+    margin-block: 0.75rem;
 }
 
 /* 40em of text, a 2rem gutter, a 14rem margin and 1.5rem padding per side. */
@@ -314,7 +443,14 @@ figcaption strong, .article-table th {
 .article-table .center { text-align: center; }
 .cell-label { display: none; }
 
-@media screen and (max-width: 48rem) {
+@media screen and (width < 35rem) {
+    body { padding: 1.5em 1em; }
+    .article > header h1 { font-size: 1.75em; }
+    .article .subtitle { font-size: 1.125em; }
+    main blockquote { margin-inline: 1em; }
+    main :is(ol, ul) { padding-inline-start: 1.5em; }
+    figure.wide > .figure-media { margin-inline: -0.5rem; }
+
     /* Keep column headings available to screen readers when rows stack. */
     .article-table thead {
         position: absolute;
