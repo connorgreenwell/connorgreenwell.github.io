@@ -24,11 +24,18 @@ main + hr {
     margin-top: 2rem;
 }
 
-body > footer {
+body > :is(header, footer) {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 0.25rem 1rem;
+}
+
+body > header {
+    align-items: baseline;
+}
+
+body > footer {
     font-size: 80%;
     text-wrap: pretty;
 }
@@ -623,7 +630,7 @@ figcaption strong, .article-table th {
 
 @media screen and (width < 35rem) {
     body { padding: 1.5em 1em; }
-    body > footer { flex-direction: column; }
+    body > :is(header, footer) { flex-direction: column; }
     .article > header h1, .article-list > header h1 { font-size: 1.75em; }
     .article-list section { display: block; }
     .article-list h2 { margin-bottom: 0.625rem; }
