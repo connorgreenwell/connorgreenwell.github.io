@@ -6,10 +6,10 @@ Run `hugo server` to preview the site at <http://localhost:1313/>.
 Run `hugo --environment production --minify` to reproduce the production build.
 Hugo writes the generated site to `public/`, which Git ignores.
 
-## Articles
+## Writing
 
-Run `hugo server -D` to include drafts at <http://localhost:1313/articles/>.
-The article list groups entries by year, newest first. Each link shows the
+Run `hugo server -D` to include drafts at <http://localhost:1313/writing/>.
+The Writing page groups entries by year, newest first. Each link shows the
 title and optional italic `subtitle`. The year sits to the left of the entries
 and moves above them below 560px.
 
