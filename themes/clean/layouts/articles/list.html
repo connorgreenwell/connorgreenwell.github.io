@@ -1,0 +1,18 @@
+{{ define "main" }}
+<header>
+    <h1>{{ .Title }}</h1>
+</header>
+{{ .Content }}
+
+{{ range .RegularPages.ByDate.Reverse }}
+<article>
+    <header>
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+    </header>
+    {{ .Summary }}
+</article>
+{{ else }}
+<p>No articles published yet.</p>
+{{ end }}
+{{ end }}

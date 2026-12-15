@@ -1,10 +1,7 @@
-<figure>
-{{ .Inner | markdownify }}
-
-{{ with .Get "caption"}}
-<figcaption>
-Figure: {{.}}
-</figcaption>
-{{ end }}
-
+<figure{{ if .Get "wide" }} class="wide"{{ end }}>
+    <div>{{ .Inner | markdownify }}</div>
+    {{ with .Get "caption" }}
+    {{ $.Page.Store.Add "figure" 1 }}
+    <figcaption><strong>Fig. {{ $.Page.Store.Get "figure" }}.</strong> {{ . | markdownify }}</figcaption>
+    {{ end }}
 </figure>

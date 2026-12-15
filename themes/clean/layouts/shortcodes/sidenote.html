@@ -1,0 +1,2 @@
+{{- .Page.Store.Add "sidenote" 1 -}}
+{{- partial "note.html" (dict "text" .Inner "number" (.Page.Store.Get "sidenote")) -}}
