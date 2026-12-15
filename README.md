@@ -11,8 +11,9 @@ Hugo writes the generated site to `public/`, which Git ignores.
 Run `hugo server -D` to include drafts at <http://localhost:1313/articles/>.
 On wide screens, individual articles use a 40em text column, a 2rem gutter and a
 14rem right margin. The site header, footer and list pages stay centered.
-Article headers span both columns. Set `subtitle` in the article’s front matter
-to add an italic line between the title and date.
+The title and optional italic `subtitle` align with the text column. The date,
+optional `location` and Hugo’s estimated reading time appear in the right margin
+on wide screens and below the title and subtitle on smaller screens.
 Markdown tables span both columns and stack into labeled rows on small screens.
 
 ### Figures

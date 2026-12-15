@@ -68,11 +68,12 @@ strong {
 .article > header {
     text-align: left;
     overflow-wrap: anywhere;
-    margin-bottom: 1.5em;
+    margin-bottom: 2em;
 }
 
 .article > header h1 {
     text-wrap: wrap;
+    text-wrap: pretty;
 }
 
 .article .subtitle {
@@ -84,8 +85,12 @@ strong {
 }
 
 .byline {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1em;
     margin-top: 0.5em;
     font-size: 0.875em;
+    line-height: 1.45;
 }
 
 p {
@@ -94,6 +99,23 @@ p {
 
 :is(h2, h3) + p {
     margin-top: 0.625em;
+}
+
+/* Keep article spacing relative to the 16px base, even on larger headings. */
+.article > :is(p, ul, ol, dl, blockquote), .article blockquote > p {
+    margin-block: 0.75rem;
+}
+
+.article > h2 {
+    margin-block: 2.5rem 0.75rem;
+}
+
+.article > h3 {
+    margin-block: 1.75rem 0.75rem;
+}
+
+.article > :is(figure, .article-table, .highlight, pre) {
+    margin-block: 1.5rem;
 }
 
 p, li, dd {
@@ -239,9 +261,19 @@ figcaption strong, .article-table th {
         margin-inline: 0 calc(-1 * var(--margin-space));
     }
 
-    .article > figure.standard:has(figcaption) {
+    .article > header, .article > figure.standard:has(figcaption) {
+        display: grid;
         grid-template-columns: minmax(0, 1fr) var(--margin-width);
         column-gap: var(--gutter);
+    }
+
+    .article > header {
+        align-items: baseline;
+    }
+
+    .byline {
+        flex-direction: column;
+        margin-top: 0;
     }
 
     .article > figure.wide figcaption {
