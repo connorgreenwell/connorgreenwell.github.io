@@ -2,7 +2,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>{{.Title}} - {{.Site.Title}}</title>
+    <title>{{ with strings.TrimSpace .Title }}{{ . }} - {{ end }}{{ .Site.Title }}</title>
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&amp;family=IBM+Plex+Sans:wght@500&amp;family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400;1,500&amp;display=swap">

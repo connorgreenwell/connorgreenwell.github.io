@@ -1,8 +1,8 @@
 ---
-title: "About Me"
+# title: "Hi there!"
 ---
 
-Hi there!
+*Hi there!*
 I’m Connor Greenwell, an applied computer vision and multimodal AI researcher focused on building systems that help us understand the physical world at scale.
 I lead federally funded research spanning remote sensing, geospatial foundation models, explainable AI, and human–environment modeling, with applications ranging from satellite-based change detection and 3D scene understanding to transportation and urban planning.
 

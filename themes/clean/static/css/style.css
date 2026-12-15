@@ -20,6 +20,10 @@ header {
     margin: 0.5em 0;
 }
 
+body > header + hr {
+    margin-bottom: 3rem;
+}
+
 main + hr {
     margin-top: 2rem;
 }
