@@ -45,24 +45,24 @@ jobs:
         with:
           path: ./public
 
-#   deploy:
-#     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-#     needs: build
-#     runs-on: ubuntu-latest
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
 
-#     permissions:
-#       pages: write
-#       id-token: write
+    permissions:
+      pages: write
+      id-token: write
 
-#     concurrency:
-#       group: pages
-#       cancel-in-progress: false
+    concurrency:
+      group: pages
+      cancel-in-progress: false
 
-#     environment:
-#       name: github-pages
-#       url: ${{ steps.deployment.outputs.page_url }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
-#     steps:
-#       - name: Deploy to GitHub Pages
-#         id: deployment
-#         uses: actions/deploy-pages@v4
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
