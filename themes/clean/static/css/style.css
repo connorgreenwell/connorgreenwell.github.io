@@ -19,7 +19,15 @@ header {
 }
 
 footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 1em;
     font-size: 80%;
+}
+
+.last-built {
+    margin-left: auto;
+    text-align: right;
 }
 
 h1, h2, h3 {
