@@ -85,6 +85,59 @@ strong {
     text-align: left;
 }
 
+.article-list section {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: 1.25rem;
+    align-items: baseline;
+    margin-top: 1.75rem;
+}
+
+.article-list h2 {
+    margin: 0;
+    font-size: 1em;
+    font-variant-numeric: tabular-nums;
+}
+
+.article-list ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.article-list li {
+    text-align: left;
+    hyphens: manual;
+    overflow-wrap: anywhere;
+    break-inside: avoid;
+}
+
+.article-list li + li {
+    margin-top: 0.875rem;
+}
+
+.article-list li a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    line-height: 1.4;
+}
+
+.article-list a strong {
+    color: #ffe900;
+    font-size: 1.125em;
+}
+
+.article-list a:is(:hover, :focus-visible) strong {
+    text-decoration: underline 1px;
+    text-underline-offset: 0.15em;
+}
+
+.article-list .subtitle {
+    display: block;
+    font-style: italic;
+}
+
 .byline {
     display: flex;
     flex-wrap: wrap;
@@ -506,7 +559,9 @@ figcaption strong, .article-table th {
 @media screen and (width < 35rem) {
     body { padding: 1.5em 1em; }
     body > footer { flex-direction: column; }
-    .article > header h1 { font-size: 1.75em; }
+    .article > header h1, .article-list > header h1 { font-size: 1.75em; }
+    .article-list section { display: block; }
+    .article-list h2 { margin-bottom: 0.625rem; }
     .article .subtitle { font-size: 1.125em; }
     main blockquote { margin-inline: 1em; }
     main :is(ol, ul) { padding-inline-start: 1.5em; }

@@ -9,6 +9,10 @@ Hugo writes the generated site to `public/`, which Git ignores.
 ## Articles
 
 Run `hugo server -D` to include drafts at <http://localhost:1313/articles/>.
+The article list groups entries by year, newest first. Each link shows the
+title and optional italic `subtitle`. The year sits to the left of the entries
+and moves above them below 560px.
+
 On wide screens, individual articles use a 40em text column, a 2rem gutter and a
 14rem right margin. The site header, footer and list pages stay centered.
 The title and optional italic `subtitle` align with the text column. The date,
@@ -18,8 +22,8 @@ on wide screens and below the title and subtitle on smaller screens.
 ### Table of contents
 
 Place `{{< toc >}}` on its own line wherever you want the table of contents.
-It links to the article’s `##` and `###` headings. To keep it out of the
-article list summary, place it after the summary break.
+It links to the article’s `##` and `###` headings. To keep it out of Hugo’s
+summary, place it after the summary break.
 
 ```markdown
 <!--more-->

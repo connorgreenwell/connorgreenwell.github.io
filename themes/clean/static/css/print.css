@@ -48,7 +48,7 @@ main:has(> .article) {
     padding-inline: 0.35em;
 }
 
-a, .chroma span {
+a, .article-list a strong, .chroma span {
     color: inherit !important;
 }
 

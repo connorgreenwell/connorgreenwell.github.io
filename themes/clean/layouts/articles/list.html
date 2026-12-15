@@ -1,18 +1,26 @@
 {{ define "main" }}
-<header>
-    <h1>{{ .Title }}</h1>
-</header>
-{{ .Content }}
-
-{{ range .RegularPages.ByDate.Reverse }}
-<article>
+<div class="article-list">
     <header>
-        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+        <h1>{{ .Title }}</h1>
     </header>
-    {{ .Summary }}
-</article>
-{{ else }}
-<p>No articles published yet.</p>
-{{ end }}
+    {{ .Content }}
+
+    {{ range .RegularPages.GroupByDate "2006" "desc" }}
+    <section>
+        <h2>{{ .Key }}</h2>
+        <ul>
+            {{ range .Pages.ByDate.Reverse }}
+            <li>
+                <a href="{{ .RelPermalink }}">
+                    <strong>{{ .Title }}</strong>
+                    {{ with .Params.subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}
+                </a>
+            </li>
+            {{ end }}
+        </ul>
+    </section>
+    {{ else }}
+    <p>No articles published yet.</p>
+    {{ end }}
+</div>
 {{ end }}
