@@ -12,10 +12,10 @@
         )) }}
     {{ end }}
     {{ range hugo.Data.papers }}
-        {{ $date := time.AsTime .date }}
+        {{ $date := time.AsTime (or .date (printf "%v-01-01" .year)) }}
         {{ $archive.Add ($date.Format "2006") (slice (dict
-            "date" $date "title" .title "subtitle" (printf "In: %s" .venue)
-            "paper" true "href" (.pdf | default "" | strings.TrimSpace)
+            "date" $date "title" .title "subtitle" (or .subtitle (printf "In: %s" .venue))
+            "pdf" (.pdf | default "" | strings.TrimSpace) "bibtex" .bibtex
         )) }}
     {{ end }}
 
@@ -30,9 +30,26 @@
             {{ range sort ($archive.Get $year) "date" "desc" }}
             <li>
                 {{ with .href }}<a href="{{ . }}">{{ end }}
-                    <strong>{{ if .paper }}<span aria-hidden="true">📄</span>&nbsp;{{ end }}{{ .title }}</strong>
+                    <strong>{{ .title }}</strong>
                     {{ with .subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}
                 {{ if .href }}</a>{{ end }}
+                {{ if or .pdf .bibtex }}
+                <div class="paper-tools">
+                    {{ if .pdf }}
+                    <a href="{{ .pdf }}" title="Open PDF" aria-label="PDF for {{ .title }} ({{ $year }})">
+                        <img src="/icons/file-type-pdf.svg" width="24" height="24" alt="">
+                    </a>
+                    {{ end }}
+                    {{ if .bibtex }}
+                    <details>
+                        <summary title="BibTeX" aria-label="BibTeX for {{ .title }} ({{ $year }})">
+                            <img src="/icons/books.svg" width="24" height="24" alt="">
+                        </summary>
+                        <pre><code>{{ .bibtex }}</code></pre>
+                    </details>
+                    {{ end }}
+                </div>
+                {{ end }}
             </li>
             {{ end }}
         </ul>

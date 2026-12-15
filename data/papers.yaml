@@ -1,0 +1,269 @@
+- title: "MIXTAPE: Middleware for Interactive XAI with Tree-Based AI Performance Evaluation"
+  year: 2026
+  venue: "NATO S&T Journal Special Issue: AI Security and Assurance for Military Systems"
+  bibtex: |-
+    @inproceedings{greenwell2026mixtape,
+      title={MIXTAPE: Middleware for Interactive XAI with Tree-Based AI Performance Evaluation},
+      author={Connor Greenwell and Tanmay Ambadkar and Sourav Panda and Shreyash Kale and Abhinav Verma and Jonathan Dodge and Brianna Major and Aashish Chaudhary and Brian Hu},
+      booktitle={NATO S\&T Journal Special Issue: AI Security and Assurance for Military Systems},
+      year={2026},
+      keywords = {Journal, Selected},
+    }
+
+- title: "Leveraging Foundation Models to Perform Open-Vocabulary 2D-to-3D Semantic Segmentation"
+  year: 2025
+  venue: "MSS Parallel (BSD, Materials & Detectors, and Passive Sensors) Conference"
+  bibtex: |-
+    @inproceedings{greenwell2025leveraging,
+      title={Leveraging Foundation Models to Perform Open-Vocabulary 2D-to-3D Semantic Segmentation},
+      author={Greenwell, Connor and Eric Smith and Matthew Leotta},
+      booktitle={MSS Parallel (BSD, Materials \& Detectors, and Passive Sensors) Conference},
+      year={2025},
+      keywords = {Abstract},
+    }
+
+- title: "Gradient-based Trajectory Optimization with Parallelized Differentiable Traffic Simulation"
+  year: 2025
+  venue: "IEEE International Conference on Robotics & Automation"
+  pdf: https://arxiv.org/pdf/2412.16750
+  bibtex: |-
+    @inproceedings{son2025gradient,
+      title={Gradient-based Trajectory Optimization with Parallelized Differentiable Traffic Simulation},
+      author={Sanghyun Son and Laura Zheng and Brian Clipp and Connor Greenwell and Sujin Philip and Ming C. Lin},
+      booktitle={IEEE International Conference on Robotics \& Automation},
+      year={2025},
+      keywords = {Conference, Selected},
+    }
+
+- title: "MIXTAPE: Middleware for Interactive XAI with Tree-Based AI Performance Evaluation"
+  year: 2025
+  venue: "NATO STO Research Symposium on AI Security and Assurance for Military Systems (IST-210)"
+  bibtex: |-
+    @inproceedings{greenwell2025mixtape,
+      title={MIXTAPE: Middleware for Interactive XAI with Tree-Based AI Performance Evaluation},
+      author={Connor Greenwell and Tanmay Ambadkar and Sourav Panda and Shreyash Kale and Abhinav Verma and Jonathan Dodge and Brianna Major and Aashish Chaudhary and Brian Hu},
+      booktitle={NATO STO Research Symposium on AI Security and Assurance for Military Systems (IST-210)},
+      year={2025},
+      keywords = {Abstract},
+    }
+
+- title: "GeoWATCH for Detecting Heavy Construction in Heterogeneous Time Series of Satellite Images"
+  date: 2024-07-07
+  venue: "IEEE International Geoscience and Remote Sensing Symposium"
+  pdf: https://arxiv.org/pdf/2407.06337
+  bibtex: |-
+    @inproceedings{crall2024geowatch,
+      title={GeoWATCH for Detecting Heavy Construction in Heterogeneous Time Series of Satellite Images},
+      author={Crall, Jon and Greenwell, Connor and Joy, David and Leotta, Matthew and Chaudhary, Aashish and Hoogs, Anthony},
+      booktitle={IEEE International Geoscience and Remote Sensing Symposium},
+      year={2024},
+      keywords = {Conference},
+    }
+
+- title: "WATCH: Wide-Area Terrestrial Change Hypercube"
+  date: 2024-01-03
+  venue: "IEEE/CVF Winter Conference on Applications of Computer Vision"
+  pdf: https://openaccess.thecvf.com/content/WACV2024/papers/Greenwell_WATCH_Wide-Area_Terrestrial_Change_Hypercube_WACV_2024_paper.pdf
+  bibtex: |-
+    @InProceedings{Greenwell_2024_WACV,
+        author    = {Greenwell, Connor and Crall, Jon and Purri, Matthew and Dana, Kristin and Jacobs, Nathan and Hadzic, Armin and Workman, Scott and Leotta, Matt},
+        title     = {WATCH: Wide-Area Terrestrial Change Hypercube},
+        booktitle = {IEEE/CVF Winter Conference on Applications of Computer Vision},
+        year      = {2024},
+      keywords = {Conference, Selected},
+    }
+
+- title: "Fusing Heterogeneous Satellite Imagery Using AI to Detect Man-made Activity for the IARPA SMART Program"
+  year: 2024
+  venue: "MSS Parallel (BSD, Materials & Detectors, and Passive Sensors) Conference"
+  bibtex: |-
+    @inproceedings{leotta2024fusing,
+      title={Fusing Heterogeneous Satellite Imagery Using AI to Detect Man-made Activity for the IARPA SMART Program},
+      author={Leotta, Matthew and Jon Crall and Connor Greenwell},
+      booktitle={MSS Parallel (BSD, Materials \& Detectors, and Passive Sensors) Conference},
+      year={2024},
+      keywords = {Abstract},
+    }
+
+- title: "Image Geo-localization with Cross-Attention"
+  year: 2022
+  subtitle: PhD dissertation, University of Kentucky
+  pdf: https://uknowledge.uky.edu/cgi/viewcontent.cgi?article=1128&context=cs_etds
+  bibtex: |-
+    @phdthesis{greenwell2022image,
+      title={Image Geo-localization with Cross-Attention},
+      school={University of Kentucky},
+      author={Greenwell, Connor},
+      year={2022},
+      keywords={Dissertation},
+    }
+
+- title: "Hierarchical Probabilistic Embeddings for Multi-View Image Classification"
+  date: 2021-07-11
+  venue: "IEEE International Geoscience and Remote Sensing Symposium"
+  pdf: https://mvrl.github.io/pdf/brodie2021embed.pdf
+  bibtex: |-
+    @inproceedings{brodie2021hierarchical,
+      title={Hierarchical Probabilistic Embeddings for Multi-View Image Classification},
+      author={Brodie, Benjamin and Khanal, Subash and Rafique, Muhammad Usman and Greenwell, Connor and Jacobs, Nathan},
+      booktitle={IEEE International Geoscience and Remote Sensing Symposium},
+      year={2021},
+      keywords = {Conference, Selected},
+    }
+
+- title: "Contrastive cross-modal pre-training: A general strategy for small sample medical imaging"
+  year: 2021
+  venue: "IEEE Journal of Biomedical and Health Informatics"
+  pdf: https://arxiv.org/pdf/2010.03060
+  bibtex: |-
+    @inproceedings{liang2021contrastive,
+      title={Contrastive cross-modal pre-training: A general strategy for small sample medical imaging},
+      author={Liang, Gongbo and Greenwell, Connor and Zhang, Yu and Xing, Xin and Wang, Xiaoqin and Kavuluru, Ramakanth and Jacobs, Nathan},
+      booktitle={IEEE Journal of Biomedical and Health Informatics},
+      year={2021},
+      keywords = {Journal},
+    }
+
+- title: "Single Image Cloud Detection via Multi-Image Fusion"
+  date: 2020-07-29
+  venue: "IEEE International Geoscience and Remote Sensing Symposium"
+  pdf: https://arxiv.org/pdf/2007.15144
+  bibtex: |-
+    @inproceedings{workman2020cloud,
+      author = {Workman, Scott and Rafique, M. Usman and Blanton, Hunter and Greenwell, Connor and Jacobs, Nathan},
+      booktitle = {IEEE International Geoscience and Remote Sensing Symposium},
+      title = {Single Image Cloud Detection via Multi-Image Fusion},
+      year = {2020},
+      keywords = {Conference},
+    }
+
+- title: "Extending Absolute Pose Regression to Multiple Scenes"
+  date: 2020-06-01
+  venue: "CVPR Joint Workshop on Long-Term Visual Localization, Visual Odometry and Geometric and Learning-based SLAM"
+  pdf: https://openaccess.thecvf.com/content_CVPRW_2020/papers/w3/Blanton_Extending_Absolute_Pose_Regression_to_Multiple_Scenes_CVPRW_2020_paper.pdf
+  bibtex: |-
+    @inproceedings{blanton2020slam,
+      author = {Blanton, Hunter and Greenwell, Connor and Workman, Scott and Jacobs, Nathan},
+      booktitle = {CVPR Joint Workshop on Long-Term Visual Localization, Visual Odometry and Geometric and Learning-based {SLAM}},
+      title = {{Extending Absolute Pose Regression to Multiple Scenes}},
+      year = {2020},
+      keywords = {Workshop},
+    }
+
+- title: "Implicit Land Use Mapping Using Social Media Imagery"
+  date: 2019-10-01
+  venue: "IEEE Applied Imagery and Pattern Recognition"
+  pdf: https://mvrl.github.io/pdf/greenwell2019implicit.pdf
+  bibtex: |-
+    @inproceedings{greenwell2019implicit,
+      author = {Greenwell, Connor and Workman, Scott and Jacobs, Nathan},
+      title = {Implicit Land Use Mapping Using Social Media Imagery},
+      booktitle = {IEEE Applied Imagery and Pattern Recognition},
+      year = {2019},
+      keywords = {Workshop},
+    }
+
+- title: "Learning to Map Nearly Anything"
+  date: 2019-07-01
+  venue: "IEEE International Geoscience and Remote Sensing Symposium"
+  pdf: https://arxiv.org/pdf/1909.06928
+  bibtex: |-
+    @inproceedings{salem2019anything,
+      author = {Salem, Tawfiq and Greenwell, Connor and Blanton, Hunter and Jacobs, Nathan},
+      title = {Learning to Map Nearly Anything},
+      year = {2019},
+      booktitle = {IEEE International Geoscience and Remote Sensing Symposium},
+      keywords = {Conference, Selected},
+    }
+
+- title: "What Goes Where: Predicting Object Distributions From Above"
+  date: 2018-07-01
+  venue: IEEE International Geoscience and Remote Sensing Symposium
+  pdf: https://arxiv.org/pdf/1808.00995
+  bibtex: |-
+    @inproceedings{greenwell2018objects,
+      author = {Greenwell, Connor and Workman, Scott and Jacobs, Nathan},
+      title = {What Goes Where: Predicting Object Distributions From Above},
+      year = {2018},
+      booktitle = {IEEE International Geoscience and Remote Sensing Symposium},
+      keywords = {Conference},
+    }
+
+- title: "Learning Geo-Temporal Image Features"
+  year: 2018
+  venue: "British Machine Vision Conference"
+  pdf: https://arxiv.org/pdf/1909.07499
+  bibtex: |-
+    @inproceedings{zhai2018geotemporal,
+      title = {Learning Geo-Temporal Image Features},
+      author = {Zhai, Menghua and Salem, Tawfiq and Greenwell, Connor and Workman, Scott and Pless, Robert and Jacobs, Nathan},
+      booktitle = {British Machine Vision Conference},
+      year = {2018},
+      keywords = {Conference},
+    }
+
+- title: A Fast Method for Estimating Transient Scene Attributes
+  date: 2016-03-07
+  venue: IEEE Winter Conference on Applications of Computer Vision
+  pdf: https://mvrl.github.io/pdf/baltenberger2016transient.pdf
+  bibtex: |-
+    @inproceedings{baltenberger2016deeptransient,
+      author = {Ryan Baltenberger and Menghua Zhai and Connor Greenwell
+        and Scott Workman and Nathan Jacobs},
+      title = {{A Fast Method for Estimating Transient Scene Attributes}},
+      year = 2016,
+      booktitle = {{IEEE Winter Conference on Applications of Computer Vision}},
+      keywords = {Conference},
+    }
+
+- title: "DeepFocal: A Method for Direct Focal Length Estimation"
+  date: 2015-09-01
+  venue: International Conference on Image Processing
+  pdf: https://mvrl.github.io/pdf/workman2015deepfocal.pdf
+  bibtex: |-
+    @inproceedings{workman2015deepfocal,
+      author = {Scott Workman and Connor Greenwell and Menghua Zhai and Ryan
+        Baltenberger and Nathan Jacobs},
+      title = {{DeepFocal: A Method for Direct Focal Length Estimation}},
+      year = 2015,
+      booktitle = {{International Conference on Image Processing}},
+      keywords = {Conference},
+    }
+
+- title: Large-Scale Geo-Facial Image Analysis
+  date: 2015-06-10
+  venue: EURASIP Journal on Image and Video Processing
+  pdf: https://link.springer.com/content/pdf/10.1186/s13640-015-0070-9.pdf
+  bibtex: |-
+    @inproceedings{islam2015largescale,
+      title={{Large-Scale Geo-Facial Image Analysis}},
+      author={Mohammad T Islam and Connor Greenwell and Richard Souvenir
+      and Nathan Jacobs},
+      booktitle={EURASIP Journal on Image and Video Processing},
+      year=2015,
+      keywords = {Journal},
+    }
+
+- title: "GeoFaces: A large database of geolocated face patches"
+  year: 2015
+  subtitle: Dataset
+  bibtex: |-
+    @dataset{islam2015geofaces,
+        title={GeoFaces: A large database of geolocated face patches},
+        author={Mohammad T Islam and Connor Greenwell and Nathan Jacobs},
+        url={https://mvrl.cse.wustl.edu/datasets/geofaces/},
+        keywords={Dataset},
+    }
+
+- title: "GeoFaceExplorer: Exploring the Geo-Dependence of Facial Attributes"
+  date: 2014-11-04
+  venue: ACM SIGSPATIAL International Workshop on Crowdsourced and Volunteered Geographic Information (GEOCROWD)
+  pdf: https://mvrl.github.io/pdf/greenwell2014faceattributes.pdf
+  bibtex: |-
+    @inproceedings{greenwell2014faceattributes,
+      author={Connor Greenwell and Scott Spurlock and Richard Souvenir and Nathan Jacobs},
+      title={{GeoFaceExplorer: Exploring the Geo-Dependence of Facial Attributes}},
+      year=2014,
+      booktitle={{ACM SIGSPATAL International Workshop on Crowdsourced and Volunteered Geographic Information (GEOCROWD)}},
+      keywords = {Workshop},
+    }
