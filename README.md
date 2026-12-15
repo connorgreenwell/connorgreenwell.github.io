@@ -15,6 +15,23 @@ The title and optional italic `subtitle` align with the text column. The date,
 optional `location` and Hugo’s estimated reading time appear in the right margin
 on wide screens and below the title and subtitle on smaller screens.
 
+### Table of contents
+
+Place `{{< toc >}}` on its own line wherever you want the table of contents.
+It links to the article’s `##` and `###` headings. To keep it out of the
+article list summary, place it after the summary break.
+
+```markdown
+<!--more-->
+
+{{< toc >}}
+
+## A roof on a grid
+```
+
+The list starts expanded on wide screens and collapsed on smaller screens.
+It is omitted from print.
+
 ### Figures
 
 Use the `figure` shortcode on its own line, with a blank line before and after the block.

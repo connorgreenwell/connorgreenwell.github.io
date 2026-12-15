@@ -20,16 +20,17 @@ header {
     margin: 0.5em 0;
 }
 
-footer {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.25em 1em;
-    font-size: 80%;
+main + hr {
+    margin-top: 2rem;
 }
 
-.last-built {
-    margin-left: auto;
-    text-align: right;
+body > footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    font-size: 80%;
+    text-wrap: pretty;
 }
 
 h1, h2, h3 {
@@ -91,6 +92,53 @@ strong {
     margin-top: 0.5em;
     font-size: 0.875em;
     line-height: 1.45;
+}
+
+.contents {
+    margin-block: 1.5rem;
+    border-block: 1px solid rgb(255 255 255 / 55%);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.contents:not(:has(li)) {
+    display: none;
+}
+
+.contents[open] {
+    padding-bottom: 0.5rem;
+}
+
+.contents summary {
+    padding-block: 0.5rem;
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.contents ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.contents ul ul {
+    padding-inline-start: 1rem;
+}
+
+.contents li {
+    text-align: left;
+    hyphens: manual;
+}
+
+.contents a {
+    display: block;
+    padding-block: 0.1875rem;
+    text-decoration: none;
+}
+
+.contents a:is(:hover, :focus-visible) {
+    text-decoration: underline;
 }
 
 p {
@@ -312,6 +360,18 @@ figcaption strong, .article-table th {
 }
 
 @media screen and (width < 59rem) {
+    .article > header:has(+ .contents) {
+        margin-bottom: 1rem;
+    }
+
+    .contents {
+        margin-block: 1rem;
+    }
+
+    .contents a {
+        padding-block: 0.5rem;
+    }
+
     .note-toggle {
         vertical-align: middle;
     }
@@ -377,7 +437,7 @@ figcaption strong, .article-table th {
         display: block;
     }
 
-    /* Floats stack consecutive notes and margin figures without overlapping. */
+    /* Stack notes and margin figures without overlapping. */
     .article > figure.margin, .article .note {
         float: right;
         clear: right;
@@ -445,6 +505,7 @@ figcaption strong, .article-table th {
 
 @media screen and (width < 35rem) {
     body { padding: 1.5em 1em; }
+    body > footer { flex-direction: column; }
     .article > header h1 { font-size: 1.75em; }
     .article .subtitle { font-size: 1.125em; }
     main blockquote { margin-inline: 1em; }
@@ -554,6 +615,6 @@ pre {
     text-decoration: underline;
 }
 
-.equation, .article-table table {
+.article > :is(h2, h3), .equation, .article-table table {
     scroll-margin-top: 2rem;
 }

@@ -1,0 +1,12 @@
+<details class="contents" open>
+    <summary>Contents</summary>
+    {{ .Page.TableOfContents }}
+</details>
+<script>
+    {
+        const contents = document.currentScript.previousElementSibling;
+        const wide = window.matchMedia('(min-width: 59rem)');
+        contents.open = wide.matches;
+        wide.addEventListener('change', event => contents.open = event.matches);
+    }
+</script>

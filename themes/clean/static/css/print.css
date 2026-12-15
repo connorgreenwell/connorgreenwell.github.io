@@ -13,7 +13,7 @@ body {
     background: white !important;
 }
 
-body > :is(header, hr, footer), .note-toggle, .figure-viewer[open] {
+body > :is(header, hr, footer), .contents, .note-toggle, .figure-viewer[open] {
     display: none;
 }
 
