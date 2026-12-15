@@ -5,16 +5,34 @@
     </header>
     {{ .Content }}
 
-    {{ range .RegularPages.GroupByDate "2006" "desc" }}
+    {{ $archive := newScratch }}
+    {{ range .RegularPages }}
+        {{ $archive.Add (.Date.Format "2006") (slice (dict
+            "date" .Date "title" .Title "subtitle" .Params.subtitle "href" .RelPermalink
+        )) }}
+    {{ end }}
+    {{ range hugo.Data.papers }}
+        {{ $date := time.AsTime .date }}
+        {{ $archive.Add ($date.Format "2006") (slice (dict
+            "date" $date "title" .title "subtitle" (printf "In: %s" .venue)
+            "paper" true "href" (.pdf | default "" | strings.TrimSpace)
+        )) }}
+    {{ end }}
+
+    {{ $years := slice }}
+    {{ range $year, $_ := $archive.Values }}
+        {{ $years = $years | append $year }}
+    {{ end }}
+    {{ range $year := sort $years "value" "desc" }}
     <section>
-        <h2>{{ .Key }}</h2>
+        <h2>{{ $year }}</h2>
         <ul>
-            {{ range .Pages.ByDate.Reverse }}
+            {{ range sort ($archive.Get $year) "date" "desc" }}
             <li>
-                <a href="{{ .RelPermalink }}">
-                    <strong>{{ .Title }}</strong>
-                    {{ with .Params.subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}
-                </a>
+                {{ with .href }}<a href="{{ . }}">{{ end }}
+                    <strong>{{ if .paper }}<span aria-hidden="true">📄</span>&nbsp;{{ end }}{{ .title }}</strong>
+                    {{ with .subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}
+                {{ if .href }}</a>{{ end }}
             </li>
             {{ end }}
         </ul>

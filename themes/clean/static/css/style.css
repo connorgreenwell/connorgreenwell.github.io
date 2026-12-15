@@ -107,6 +107,7 @@ strong {
 
 .article-list li {
     text-align: left;
+    line-height: 1.4;
     hyphens: manual;
     overflow-wrap: anywhere;
     break-inside: avoid;
@@ -120,12 +121,14 @@ strong {
     display: block;
     color: inherit;
     text-decoration: none;
-    line-height: 1.4;
+}
+
+.article-list li strong {
+    font-size: 1.125em;
 }
 
 .article-list a strong {
     color: #ffe900;
-    font-size: 1.125em;
 }
 
 .article-list a:is(:hover, :focus-visible) strong {

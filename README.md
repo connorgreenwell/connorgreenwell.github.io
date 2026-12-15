@@ -13,6 +13,11 @@ The article list groups entries by year, newest first. Each link shows the
 title and optional italic `subtitle`. The year sits to the left of the entries
 and moves above them below 560px.
 
+For papers, add `title`, `date` and `venue` to [data/papers.yaml](data/papers.yaml).
+The archive adds 📄 before each paper title and displays the venue as the
+subtitle. Include a direct `pdf` URL to make the entry clickable. Omit it to
+list the paper as plain text. Papers have no local page.
+
 On wide screens, individual articles use a 40em text column, a 2rem gutter and a
 14rem right margin. The site header, footer and list pages stay centered.
 The title and optional italic `subtitle` align with the text column. The date,
