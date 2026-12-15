@@ -1,9 +1,7 @@
-baseURL = "http://connorgreenwell.com/"
-languageCode = "en-us"
+baseURL = "https://connorgreenwell.com/"
+locale = "en-US"
 title = "Connor Greenwell"
 theme = "clean"
 
-googleAnalytics = "foobar"
-
 [markup.goldmark.renderer]
-unsafe= true
+unsafe = true
