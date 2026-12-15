@@ -5,3 +5,16 @@ theme = "clean"
 
 [markup.goldmark.renderer]
 unsafe = true
+
+[markup.goldmark.parser.attribute]
+block = true
+
+[markup.goldmark.extensions.passthrough]
+enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+inline = [['\(', '\)']]
+block = [['\[', '\]'], ['$$', '$$']]
+
+[markup.highlight]
+noClasses = false

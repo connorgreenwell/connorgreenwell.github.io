@@ -1,0 +1,10 @@
+{{- /* Hugo can reuse Page.Store on a live rebuild. Restart each sequence
+       when the source position returns to the beginning of the page. */ -}}
+{{- $key := printf "sequence-%s" .kind -}}
+{{- $previous := .item.Page.Store.Get $key -}}
+{{- $number := 1 -}}
+{{- if and $previous (lt $previous.ordinal .item.Ordinal) -}}
+    {{- $number = add $previous.number 1 -}}
+{{- end -}}
+{{- .item.Page.Store.Set $key (dict "ordinal" .item.Ordinal "number" $number) -}}
+{{- return $number -}}

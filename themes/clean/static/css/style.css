@@ -114,7 +114,7 @@ p {
     margin-block: 1.75rem 0.75rem;
 }
 
-.article > :is(figure, .article-table, .highlight, pre) {
+.article > :is(figure, .article-table, .highlight, pre, .equation) {
     margin-block: 1.5rem;
 }
 
@@ -138,7 +138,7 @@ img {
     height: auto;
 }
 
-figure, .article-table {
+figure {
     margin: 1.75rem 0;
 }
 
@@ -225,7 +225,7 @@ figcaption strong, .article-table th {
 }
 
 /* 40em of text, a 2rem gutter, a 14rem margin and 1.5rem padding per side. */
-@media (min-width: 59rem) {
+@media (min-width: 59rem), print and (min-width: 38rem) {
     /* Center the complete grid about the unchanged site header. */
     main:has(> .article) {
         display: grid;
@@ -289,24 +289,32 @@ figcaption strong, .article-table th {
 .article-table table {
     width: 100%;
     border-collapse: collapse;
+    border-block: 1.5px solid;
     text-align: left;
 }
 
 .article-table th, .article-table td {
-    padding: 0.5em 0.75em;
-    border-bottom: 1px solid rgb(255 255 255 / 35%);
+    padding: 0.375em 0.625em;
 }
 
 .article-table th {
     text-align: inherit;
-    border-color: currentColor;
+    border-bottom: 1px solid;
+}
+
+.article-table :where(tbody tr:first-child) td {
+    padding-top: 0.625em;
+}
+
+.article-table :where(tbody tr:last-child) td {
+    padding-bottom: 0.625em;
 }
 
 .article-table .right { text-align: right; }
 .article-table .center { text-align: center; }
 .cell-label { display: none; }
 
-@media (max-width: 48rem) {
+@media screen and (max-width: 48rem) {
     /* Keep column headings available to screen readers when rows stack. */
     .article-table thead {
         position: absolute;
@@ -320,13 +328,12 @@ figcaption strong, .article-table th {
         display: block;
     }
 
-    .article-table tr {
+    .article-table tbody tr {
         padding-block: 0.625rem;
-        border-block-start: 1px solid rgb(255 255 255 / 55%);
     }
 
-    .article-table tr:last-child {
-        border-block-end: 1px solid rgb(255 255 255 / 55%);
+    .article-table tr + tr {
+        border-top: 1px solid rgb(255 255 255 / 55%);
     }
 
     .article-table td {
@@ -351,9 +358,66 @@ figcaption strong, .article-table th {
     }
 }
 
-pre code {
+/* Code and mathematics */
+code, pre {
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 80%;
+    hyphens: none;
+    tab-size: 4;
+}
+
+:not(pre) > code {
+    font-size: 0.875em;
+    overflow-wrap: anywhere;
+}
+
+pre {
+    padding: 1em 1.25em;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    background: #004989;
+    overflow-x: auto;
+}
+
+.highlight pre { margin: 0; }
+.chroma :is(.k, .kd, .kn, .kr, .ow) { color: #ffed81; }
+.chroma :is(.nb, .nf, .nc, .kt) { color: #9ff8ff; }
+.chroma :is(.s, .s1, .s2, .si, .mi, .mf, .kc) { color: #ffceac; }
+.chroma :is(.c, .c1, .cm, .ln, .lnt) { color: #c4d9ee; }
+.chroma .hl { background: #0067c6; }
+.chroma :is(.ln, .lnt) {
+    margin-right: 1em;
+    user-select: none;
+}
+
+.equation {
+    display: flex;
+    gap: 0.75em;
+    align-items: center;
+}
+
+.formula {
+    flex: 1;
+    min-width: 0;
+    padding-block: 0.25em;
+    font-size: 1.125em;
+    overflow-x: auto;
+}
+
+.formula .katex {
     display: block;
-    overflow-x: scroll;
+    min-width: max-content;
+}
+
+.equation a {
+    color: inherit;
+    text-decoration: none;
+    font-variant-numeric: tabular-nums;
+}
+
+.equation a:hover, .equation a:focus {
+    text-decoration: underline;
+}
+
+.equation, .article-table table {
+    scroll-margin-top: 2rem;
 }

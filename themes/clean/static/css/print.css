@@ -1,0 +1,81 @@
+@page {
+    margin: 18mm 16mm;
+}
+
+body {
+    --gutter: 16pt;
+    --margin-width: 114pt;
+    max-width: none;
+    padding: 0;
+    font-size: 11pt;
+    line-height: 1.4;
+    color: #111;
+    background: white !important;
+}
+
+body > :is(header, hr, footer), .note-toggle {
+    display: none;
+}
+
+/* Flow the text across pages and reserve space for notes on wider paper. */
+main:has(> .article) {
+    display: block;
+    margin-inline: 0;
+}
+
+@media (min-width: 38rem) {
+    main:has(> .article) {
+        margin-right: var(--margin-space);
+    }
+}
+
+@media (width < 38rem) {
+    .article > figure.wide, .article > .article-table {
+        margin-inline: 0;
+    }
+}
+
+.note {
+    display: block;
+    margin: 0.5em 1em;
+}
+
+.note, figcaption, .article-table table {
+    font-size: 9pt;
+}
+
+.article-table :is(th, td) {
+    padding-inline: 0.35em;
+}
+
+a, .chroma span {
+    color: inherit !important;
+}
+
+pre, .chroma .hl {
+    background: none;
+}
+
+pre {
+    padding: 0;
+    font-size: 9pt;
+    white-space: pre-wrap;
+}
+
+pre, .formula, .article-table {
+    overflow: visible;
+    overflow-wrap: anywhere;
+}
+
+header, h2, h3 {
+    break-after: avoid;
+}
+
+header, figure, .note, .article-table, tr, pre, .equation {
+    break-inside: avoid;
+}
+
+p, li {
+    orphans: 3;
+    widows: 3;
+}

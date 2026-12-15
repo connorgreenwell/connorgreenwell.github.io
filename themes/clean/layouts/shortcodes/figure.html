@@ -5,7 +5,7 @@
 <figure class="{{ $size }}">
     <div>{{ .Inner | markdownify }}</div>
     {{ with .Get "caption" }}
-    {{ $.Page.Store.Add "figure" 1 }}
-    <figcaption><strong>Fig. {{ $.Page.Store.Get "figure" }}.</strong> {{ . | markdownify }}</figcaption>
+    {{ $number := partial "number.html" (dict "item" $ "kind" "figure") }}
+    <figcaption><strong>Fig. {{ $number }}.</strong> {{ . | markdownify }}</figcaption>
     {{ end }}
 </figure>

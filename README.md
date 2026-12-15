@@ -14,7 +14,6 @@ On wide screens, individual articles use a 40em text column, a 2rem gutter and a
 The title and optional italic `subtitle` align with the text column. The date,
 optional `location` and Hugo’s estimated reading time appear in the right margin
 on wide screens and below the title and subtitle on smaller screens.
-Markdown tables span both columns and stack into labeled rows on small screens.
 
 ### Figures
 
@@ -50,3 +49,42 @@ Line up the two images.{{< marginnote >}}This is called *image registration*.{{<
 Notes appear in the right margin on wide screens. On smaller screens, tap the number
 or ⊕ to open a note, or focus the marker and press Space. Standard Markdown footnotes
 still appear at the end of the article.
+
+### Tables
+
+Plain Markdown tables span both columns. To number a table and place its caption
+in the margin, add an attribute line immediately below the last row. Include
+`.wide` inside the braces to span both columns with the caption underneath.
+On phones, rows stack into label and value pairs using the column headings.
+
+```markdown
+| Roof width | Changed pixels |
+| ---------: | -------------: |
+|       4 px |             12 |
+|       8 px |             12 |
+{#roof-area caption="Both roofs are six pixels tall."}
+```
+
+Use `[the table](#roof-area)` to link to this example. IDs are optional.
+
+### Equations
+
+Hugo renders LaTeX to MathML during the build. No scripts or front matter are
+required. Use `\(2/h\)` inline, including in notes. For display math, surround
+the expression with `$$` or `\[` and `\]` on separate lines.
+
+```markdown
+$$
+\frac{2h}{wh} = \frac{2}{w}
+$$
+{#eq-change}
+```
+
+An ID gives the equation a number and a link target. Omit the attribute line
+for an unnumbered equation. Link by ID with `[the equation](#eq-change)`.
+
+### Code and printing
+
+Use fenced code blocks with a language name such as `python`. Long lines scroll
+within the block on screen and wrap in print. The print stylesheet hides site
+navigation, shows every note and keeps table headings visible.

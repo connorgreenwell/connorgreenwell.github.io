@@ -1,6 +1,11 @@
 {{ $headers := index .THead 0 }}
+{{ $caption := .Attributes.caption }}
+{{ if $caption }}
+    {{ $wide := in (split (default "" .Attributes.class) " ") "wide" }}
+    <figure class="{{ if $wide }}wide{{ else }}standard{{ end }}">
+{{ end }}
 <div class="article-table">
-    <table role="table">
+    <table role="table"{{ with .Attributes.id }} id="{{ . }}"{{ end }}{{ if $caption }} aria-describedby="table-caption-{{ .Ordinal }}"{{ end }}>
         <thead role="rowgroup">
             <tr role="row">
                 {{ range $headers }}
@@ -22,3 +27,8 @@
         </tbody>
     </table>
 </div>
+{{ if $caption }}
+    {{ $number := partial "number.html" (dict "item" . "kind" "table") }}
+    <figcaption id="table-caption-{{ .Ordinal }}"><strong>Table {{ $number }}.</strong> {{ $caption }}</figcaption>
+    </figure>
+{{ end }}

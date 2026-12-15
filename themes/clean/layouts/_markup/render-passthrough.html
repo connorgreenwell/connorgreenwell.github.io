@@ -1,0 +1,13 @@
+{{- $block := eq .Type "block" -}}
+{{- $math := transform.ToMath .Inner (dict "displayMode" $block) -}}
+{{- if $block -}}
+    <div class="equation"{{ with .Attributes.id }} id="{{ . }}"{{ end }}>
+        <div class="formula">{{ $math }}</div>
+        {{ with .Attributes.id }}
+            {{ $number := partial "number.html" (dict "item" $ "kind" "equation") }}
+            <a href="#{{ . }}" aria-label="Equation {{ $number }}">({{ $number }})</a>
+        {{ end }}
+    </div>
+{{- else -}}
+    {{- $math -}}
+{{- end -}}
